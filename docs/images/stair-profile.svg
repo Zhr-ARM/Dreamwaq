@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+  <title id="title">外挑楼梯剖面与四个参数</title>
+  <desc id="desc">相邻前沿水平间距 283 毫米，级高 148 毫米，前沿向外突出 20 毫米，厚度 30 毫米。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path fill="#1d5677" d="M0 0L10 5L0 10Z"/></marker>
+  </defs>
+  <rect width="900" height="330" rx="16" fill="#f3f7fb"/>
+  <path fill="#abc2d3" d="M40 286H130V179H413V79H664V301H40Z"/>
+  <path fill="#de802f" d="M110 179H413V209H110Z M393 79H664V109H393Z"/>
+  <g stroke="#416787" stroke-width="1.5" stroke-dasharray="4 4"><path d="M110 173V43M393 73V43M148 179H49M393 79H49M670 79H710M670 109H710M393 114V162M413 114V162"/></g>
+  <g stroke="#1d5677" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)" fill="none">
+    <path d="M114 50H389"/><path d="M58 83V175"/><path d="M397 148H409"/><path d="M703 83V105"/>
+  </g>
+  <g fill="#113951" font-family="system-ui, 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="600">
+    <text x="251" y="32" text-anchor="middle">前沿间距 283 mm</text>
+    <text x="75" y="135">级高 148 mm</text>
+    <text x="430" y="155">外挑 20 mm</text>
+    <text x="722" y="101">厚度 30 mm</text>
+    <text x="205" y="262" font-family="monospace" font-size="20">--stair_mm 148 283 20 30</text>
+    <text x="846" y="297" text-anchor="end" font-size="15" fill="#496a80">尺寸示意 · 非等比例</text>
+  </g>
+</svg>
