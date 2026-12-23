@@ -2,7 +2,7 @@
 
 ## 项目沿革
 
-CDUT Dog 任务、训练适配、机器人资源和跨仿真工具从 [Zhr-ARM/rcdog_lab 的 DreamWaQ 工程](https://github.com/Zhr-ARM/rcdog_lab/tree/dreamwaq/himloco/dreamwaq) 独立整理，并同步此后在训练工程中的改动。自有部分延续原项目的 [GPL-3.0](LICENSE)。本仓库保留上游版权声明、文件头和各组件的许可证。
+本项目为 CDUT Dog 提供训练任务、机器人资源和跨仿真工具。项目自有部分采用 [GPL-3.0](LICENSE)。本仓库保留上游版权声明、文件头和各组件的许可证。
 
 训练框架基于 Jungyeon Lee（curieuxjy）的 [go2_dreamwaq 中的 dreamwaq](https://github.com/curieuxjy/go2_dreamwaq/tree/main/dreamwaq)。感谢作者公开独立复现，特别是 CENet 与 PPO 训练流程。原始 [MIT 许可及版权声明](LICENSES/DreamWaQ-MIT.txt) 随仓库提供。算法来自 I Made Aswin Nahrendra、Byeongho Yu 与 Hyun Myung 的 [DreamWaQ 论文](https://arxiv.org/abs/2301.10602)。本仓库由 CDUT Dog 项目维护。
 

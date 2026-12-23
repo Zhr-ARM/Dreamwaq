@@ -2,9 +2,10 @@ from legged_gym.envs.base.legged_robot_config import LeggedRobotCfg, LeggedRobot
 
 
 class CdutDogCfg(LeggedRobotCfg):
-    """DreamWaQ configuration for CDUT Dog (rcdog_lab URDF).
-    Inherits directly from LeggedRobotCfg; DreamWaQ/terrain/reward/DR params
-    reference A1RoughWaqCfg, while standing pose and joint PD reference rcdog_lab.
+    """DreamWaQ configuration for CDUT Dog with the MID360 assembly.
+
+    Terrain and reward settings build on A1RoughWaqCfg. The standing pose
+    and joint gains are specific to CDUT Dog.
     """
 
     class terrain(LeggedRobotCfg.terrain):
@@ -41,7 +42,7 @@ class CdutDogCfg(LeggedRobotCfg):
         episode_length_s = 20
 
     class init_state(LeggedRobotCfg.init_state):
-        # Standing height & default joint angles from Zhr-ARM/rcdog_lab (rcdog.py)
+        # Initial base height and nominal CDUT Dog joint angles.
         pos = [0.0, 0.0, 0.37]  # x,y,z [m]
         default_joint_angles = {  # = target angles [rad] when action = 0.0
             "fl_hip_joint": 0.0,
@@ -59,7 +60,7 @@ class CdutDogCfg(LeggedRobotCfg):
         }
 
     class control(LeggedRobotCfg.control):
-        # PD Drive parameters from Zhr-ARM/rcdog_lab (rcdog.py)
+        # Joint-side gains before J60 quantization.
         control_type = "P"
         quantize_j60_pd = True  # Encode nominal joint gains before motor randomization.
         stiffness = {
@@ -148,9 +149,7 @@ class CdutDogCfg(LeggedRobotCfg):
         com_range = [-0.05, 0.05]
 
     class rewards(LeggedRobotCfg.rewards):
-        """DreamWaQ paper reward weights (referencing A1RoughWaqCfg),
-        with base_height_target matched to rcdog_lab standing height (0.33 m).
-        """
+        """CDUT Dog reward weights with a target standing height of 0.33 m."""
 
         only_positive_rewards = False
         soft_dof_pos_limit = 0.9

@@ -22,7 +22,7 @@
 
 这种策略依靠接触后的反馈适应地面。面对远处的缺口、悬空落脚点或必须提前绕行的障碍，仍需要额外感知和规划。
 
-本项目基于 [Jungyeon Lee 的 DreamWaQ 独立复现](https://github.com/curieuxjy/go2_dreamwaq/tree/main/dreamwaq)，增加了 CDUT Dog 机体、外挑楼梯课程、直行和偏移奖励、传感器与电机建模、ONNX 导出和 Viser 交互验证。这里发布训练与跨仿真源码，**不附带预训练权重**。实机 ROS 2 工程见 [rcdog_lab](https://github.com/Zhr-ARM/rcdog_lab/tree/dreamwaq/himloco/rc_dog2027)。
+本项目基于 [Jungyeon Lee 的 DreamWaQ 独立复现](https://github.com/curieuxjy/go2_dreamwaq/tree/main/dreamwaq)，增加了 CDUT Dog 机体、外挑楼梯课程、直行和偏移奖励、传感器与电机建模、ONNX 导出和 Viser 交互验证。仓库提供训练与跨仿真源码，**不附带预训练权重**。
 
 ## 快速开始
 
@@ -216,4 +216,4 @@ MuJoCo 默认对匹配的 CDUT Dog 启用一组固定的硬件模拟参数，可
 }
 ```
 
-项目自有部分延续 [rcdog_lab](https://github.com/Zhr-ARM/rcdog_lab) 的 [GPL-3.0](LICENSE)。保留 [上游 DreamWaQ MIT 声明](LICENSES/DreamWaQ-MIT.txt)、[legged_gym 许可](legged_gym/LICENSE) 与 [rsl_rl 许可](rsl_rl/LICENSE)。资源来源与适用范围见 [第三方说明](THIRD_PARTY_NOTICES.md)。
+项目自有部分采用 [GPL-3.0](LICENSE)。保留 [上游 DreamWaQ MIT 声明](LICENSES/DreamWaQ-MIT.txt)、[legged_gym 许可](legged_gym/LICENSE) 与 [rsl_rl 许可](rsl_rl/LICENSE)。资源来源与适用范围见 [第三方说明](THIRD_PARTY_NOTICES.md)。
