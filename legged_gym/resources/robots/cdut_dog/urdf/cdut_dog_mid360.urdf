@@ -1,0 +1,1338 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="cdut_dog">
+  <!-- MID360. Nominal total 13.5 kg. The 0.77685155181 kg residual follows the base mass distribution. -->
+  <material name="base_link_visual_00_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.96" />
+  </material>
+  <material name="base_link_visual_01_material">
+    <color rgba="0.776470588235 0.780392156863 0.96862745098 1" />
+  </material>
+  <material name="base_link_visual_02_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="base_link_visual_03_material">
+    <color rgba="0.250980392157 0.250980392157 0.250980392157 1" />
+  </material>
+  <material name="base_link_visual_04_material">
+    <color rgba="0.752941176471 0.752941176471 0.752941176471 1" />
+  </material>
+  <material name="base_link_visual_05_material">
+    <color rgba="0.525490196078 0.525490196078 0.525490196078 1" />
+  </material>
+  <material name="base_link_visual_06_material">
+    <color rgba="0.850980392157 0.850980392157 0.850980392157 1" />
+  </material>
+  <material name="base_link_visual_07_material">
+    <color rgba="1 0 0.0156862745098 1" />
+  </material>
+  <material name="base_link_visual_08_material">
+    <color rgba="0.792156862745 0.819607843137 0.933333333333 1" />
+  </material>
+  <material name="base_link_visual_09_material">
+    <color rgba="0.909803921569 0.443137254902 0.0313725490196 1" />
+  </material>
+  <material name="base_link_visual_10_material">
+    <color rgba="1 0 0 1" />
+  </material>
+  <material name="base_link_visual_11_material">
+    <color rgba="0.905882352941 1 0.972549019608 1" />
+  </material>
+  <material name="fl_hip_joint_visual_00_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="fl_hip_joint_visual_01_material">
+    <color rgba="0.905882352941 1 0.972549019608 1" />
+  </material>
+  <material name="fl_hip_joint_visual_02_material">
+    <color rgba="0.776470588235 0.780392156863 0.96862745098 1" />
+  </material>
+  <material name="fl_hip_joint_visual_03_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.96" />
+  </material>
+  <material name="fl_thigh_joint_visual_00_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="fl_thigh_joint_visual_01_material">
+    <color rgba="0.776470588235 0.780392156863 0.96862745098 1" />
+  </material>
+  <material name="fl_thigh_joint_visual_02_material">
+    <color rgba="0.341176470588 0.360784313725 1 1" />
+  </material>
+  <material name="fl_thigh_joint_visual_03_material">
+    <color rgba="0.501960784314 0.501960784314 1 1" />
+  </material>
+  <material name="fl_thigh_joint_visual_04_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.77" />
+  </material>
+  <material name="fl_thigh_joint_visual_05_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.96" />
+  </material>
+  <material name="fl_thigh_joint_visual_06_material">
+    <color rgba="0.752941176471 0.752941176471 0.752941176471 1" />
+  </material>
+  <material name="fl_calf_joint_visual_00_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.77" />
+  </material>
+  <material name="fl_calf_joint_visual_01_material">
+    <color rgba="0.752941176471 0.752941176471 0.752941176471 1" />
+  </material>
+  <material name="fl_calf_joint_visual_02_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="fl_calf_joint_visual_03_material">
+    <color rgba="0.501960784314 0.501960784314 1 1" />
+  </material>
+  <material name="fl_foot_link_visual_00_material">
+    <color rgba="0.792156862745 0.819607843137 0.933333333333 1" />
+  </material>
+  <material name="fr_hip_joint_visual_00_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.96" />
+  </material>
+  <material name="fr_hip_joint_visual_01_material">
+    <color rgba="0.776470588235 0.780392156863 0.96862745098 1" />
+  </material>
+  <material name="fr_hip_joint_visual_02_material">
+    <color rgba="0.905882352941 1 0.972549019608 1" />
+  </material>
+  <material name="fr_hip_joint_visual_03_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="fr_thigh_joint_visual_00_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="fr_thigh_joint_visual_01_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.96" />
+  </material>
+  <material name="fr_thigh_joint_visual_02_material">
+    <color rgba="0.792156862745 0.819607843137 0.933333333333 1" />
+  </material>
+  <material name="fr_thigh_joint_visual_03_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.77" />
+  </material>
+  <material name="fr_thigh_joint_visual_04_material">
+    <color rgba="0.776470588235 0.780392156863 0.96862745098 1" />
+  </material>
+  <material name="fr_thigh_joint_visual_05_material">
+    <color rgba="0.501960784314 0.501960784314 1 1" />
+  </material>
+  <material name="fr_thigh_joint_visual_06_material">
+    <color rgba="0.533333333333 0.0274509803922 1 1" />
+  </material>
+  <material name="fr_thigh_joint_visual_07_material">
+    <color rgba="0.752941176471 0.752941176471 0.752941176471 1" />
+  </material>
+  <material name="fr_calf_joint_visual_00_material">
+    <color rgba="0.501960784314 0.501960784314 1 1" />
+  </material>
+  <material name="fr_calf_joint_visual_01_material">
+    <color rgba="0.752941176471 0.752941176471 0.752941176471 1" />
+  </material>
+  <material name="fr_calf_joint_visual_02_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="fr_calf_joint_visual_03_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.77" />
+  </material>
+  <material name="fr_foot_link_visual_00_material">
+    <color rgba="0.792156862745 0.819607843137 0.933333333333 1" />
+  </material>
+  <material name="rl_hip_joint_visual_00_material">
+    <color rgba="0.905882352941 1 0.972549019608 1" />
+  </material>
+  <material name="rl_hip_joint_visual_01_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="rl_hip_joint_visual_02_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.96" />
+  </material>
+  <material name="rl_hip_joint_visual_03_material">
+    <color rgba="0.776470588235 0.780392156863 0.96862745098 1" />
+  </material>
+  <material name="rl_thigh_joint_visual_00_material">
+    <color rgba="0.501960784314 0.501960784314 1 1" />
+  </material>
+  <material name="rl_thigh_joint_visual_01_material">
+    <color rgba="0.752941176471 0.752941176471 0.752941176471 1" />
+  </material>
+  <material name="rl_thigh_joint_visual_02_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="rl_thigh_joint_visual_03_material">
+    <color rgba="0.776470588235 0.780392156863 0.96862745098 1" />
+  </material>
+  <material name="rl_thigh_joint_visual_04_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.96" />
+  </material>
+  <material name="rl_thigh_joint_visual_05_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.77" />
+  </material>
+  <material name="rl_thigh_joint_visual_06_material">
+    <color rgba="0.341176470588 0.360784313725 1 1" />
+  </material>
+  <material name="rl_calf_joint_visual_00_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.77" />
+  </material>
+  <material name="rl_calf_joint_visual_01_material">
+    <color rgba="0.752941176471 0.752941176471 0.752941176471 1" />
+  </material>
+  <material name="rl_calf_joint_visual_02_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="rl_calf_joint_visual_03_material">
+    <color rgba="0.501960784314 0.501960784314 1 1" />
+  </material>
+  <material name="rl_foot_link_visual_00_material">
+    <color rgba="0.792156862745 0.819607843137 0.933333333333 1" />
+  </material>
+  <material name="rr_hip_joint_visual_00_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.96" />
+  </material>
+  <material name="rr_hip_joint_visual_01_material">
+    <color rgba="0.776470588235 0.780392156863 0.96862745098 1" />
+  </material>
+  <material name="rr_hip_joint_visual_02_material">
+    <color rgba="0.905882352941 1 0.972549019608 1" />
+  </material>
+  <material name="rr_hip_joint_visual_03_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="rr_thigh_joint_visual_00_material">
+    <color rgba="0.792156862745 0.819607843137 0.933333333333 1" />
+  </material>
+  <material name="rr_thigh_joint_visual_01_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.77" />
+  </material>
+  <material name="rr_thigh_joint_visual_02_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="rr_thigh_joint_visual_03_material">
+    <color rgba="0.776470588235 0.780392156863 0.96862745098 1" />
+  </material>
+  <material name="rr_thigh_joint_visual_04_material">
+    <color rgba="0.533333333333 0.0274509803922 1 1" />
+  </material>
+  <material name="rr_thigh_joint_visual_05_material">
+    <color rgba="0.501960784314 0.501960784314 1 1" />
+  </material>
+  <material name="rr_thigh_joint_visual_06_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.96" />
+  </material>
+  <material name="rr_thigh_joint_visual_07_material">
+    <color rgba="0.752941176471 0.752941176471 0.752941176471 1" />
+  </material>
+  <material name="rr_calf_joint_visual_00_material">
+    <color rgba="0.501960784314 0.501960784314 1 1" />
+  </material>
+  <material name="rr_calf_joint_visual_01_material">
+    <color rgba="0.752941176471 0.752941176471 0.752941176471 1" />
+  </material>
+  <material name="rr_calf_joint_visual_02_material">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="rr_calf_joint_visual_03_material">
+    <color rgba="0.705882352941 0.623529411765 1 0.77" />
+  </material>
+  <material name="rr_foot_link_visual_00_material">
+    <color rgba="0.792156862745 0.819607843137 0.933333333333 1" />
+  </material>
+  <material name="mid360_body_material">
+    <color rgba="0.73 0.76 0.79 1" />
+  </material>
+  <material name="mid360_struct_material">
+    <color rgba="0.25 0.27 0.30 1" />
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000140415344211 -0.000233629996556 0.00825825744817" />
+      <mass value="5.29922123464" />
+      <inertia ixx="0.0239200595754639" ixy="3.19868450854678e-05" ixz="-0.000382966622513881" iyy="0.080022873577188" iyz="-5.26396278673761e-05" izz="0.0942009367803631" />
+    </inertial>
+    <visual name="base_link_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_00.STL" />
+      </geometry>
+      <material name="base_link_visual_00_material" />
+    </visual>
+    <visual name="base_link_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_01.STL" />
+      </geometry>
+      <material name="base_link_visual_01_material" />
+    </visual>
+    <visual name="base_link_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_02.STL" />
+      </geometry>
+      <material name="base_link_visual_02_material" />
+    </visual>
+    <visual name="base_link_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_03.STL" />
+      </geometry>
+      <material name="base_link_visual_03_material" />
+    </visual>
+    <visual name="base_link_visual_04">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_04.STL" />
+      </geometry>
+      <material name="base_link_visual_04_material" />
+    </visual>
+    <visual name="base_link_visual_05">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_05.STL" />
+      </geometry>
+      <material name="base_link_visual_05_material" />
+    </visual>
+    <visual name="base_link_visual_06">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_06.STL" />
+      </geometry>
+      <material name="base_link_visual_06_material" />
+    </visual>
+    <visual name="base_link_visual_07">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_07.STL" />
+      </geometry>
+      <material name="base_link_visual_07_material" />
+    </visual>
+    <visual name="base_link_visual_08">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_08.STL" />
+      </geometry>
+      <material name="base_link_visual_08_material" />
+    </visual>
+    <visual name="base_link_visual_09">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_09.STL" />
+      </geometry>
+      <material name="base_link_visual_09_material" />
+    </visual>
+    <visual name="base_link_visual_10">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_10.STL" />
+      </geometry>
+      <material name="base_link_visual_10_material" />
+    </visual>
+    <visual name="base_link_visual_11">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/base_link_color_11.STL" />
+      </geometry>
+      <material name="base_link_visual_11_material" />
+    </visual>
+    <collision name="base_main_collision">
+      <origin rpy="0 0 0" xyz="-4.51486070752e-13 1.8776646904e-14 0.0194000003412" />
+      <geometry>
+        <box size="0.342400000356 0.215000011921 0.126800000295" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="fl_hip_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0548142007942 -0.0061624548035 -2.62339938271e-11" />
+      <mass value="0.5946" />
+      <inertia ixx="0.000388046027106" ixy="8.39394069653e-06" ixz="-2.57820926635e-13" iyy="0.000461794808348" iyz="-4.35608092366e-13" izz="0.000489164304753" />
+    </inertial>
+    <visual name="fl_hip_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_hip_joint_color_00.STL" />
+      </geometry>
+      <material name="fl_hip_joint_visual_00_material" />
+    </visual>
+    <visual name="fl_hip_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_hip_joint_color_01.STL" />
+      </geometry>
+      <material name="fl_hip_joint_visual_01_material" />
+    </visual>
+    <visual name="fl_hip_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_hip_joint_color_02.STL" />
+      </geometry>
+      <material name="fl_hip_joint_visual_02_material" />
+    </visual>
+    <visual name="fl_hip_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_hip_joint_color_03.STL" />
+      </geometry>
+      <material name="fl_hip_joint_visual_03_material" />
+    </visual>
+    <collision name="fl_hip_joint_motor_collision">
+      <origin rpy="-1.5707963268 -1.11022302463e-15 1.33226762955e-15" xyz="0.0597 -0.0109 -4.824844968e-14" />
+      <geometry>
+        <cylinder length="0.063" radius="0.03825" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fl_hip_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="0.165 0.053 -5.53654344593e-14" />
+    <parent link="base_link" />
+    <child link="fl_hip_joint" />
+    <axis xyz="1 0 0" />
+    <limit effort="19.94" lower="-0.7" upper="0.7" velocity="24.18" />
+  </joint>
+  <link name="fl_thigh_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00429165042961 0.0725858427381 0.0254854676743" />
+      <mass value="1.09034469134" />
+      <inertia ixx="0.00449502753663" ixy="0.0001570032166" ixz="0.000662459554847" iyy="0.0038803972616" iyz="-0.000829742700691" izz="0.00168710343895" />
+    </inertial>
+    <visual name="fl_thigh_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_thigh_joint_color_00.STL" />
+      </geometry>
+      <material name="fl_thigh_joint_visual_00_material" />
+    </visual>
+    <visual name="fl_thigh_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_thigh_joint_color_01.STL" />
+      </geometry>
+      <material name="fl_thigh_joint_visual_01_material" />
+    </visual>
+    <visual name="fl_thigh_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_thigh_joint_color_02.STL" />
+      </geometry>
+      <material name="fl_thigh_joint_visual_02_material" />
+    </visual>
+    <visual name="fl_thigh_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_thigh_joint_color_03.STL" />
+      </geometry>
+      <material name="fl_thigh_joint_visual_03_material" />
+    </visual>
+    <visual name="fl_thigh_joint_visual_04">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_thigh_joint_color_04.STL" />
+      </geometry>
+      <material name="fl_thigh_joint_visual_04_material" />
+    </visual>
+    <visual name="fl_thigh_joint_visual_05">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_thigh_joint_color_05.STL" />
+      </geometry>
+      <material name="fl_thigh_joint_visual_05_material" />
+    </visual>
+    <visual name="fl_thigh_joint_visual_06">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_thigh_joint_color_06.STL" />
+      </geometry>
+      <material name="fl_thigh_joint_visual_06_material" />
+    </visual>
+    <collision name="fl_thigh_joint_motor_collision">
+      <origin rpy="-1.57079632679 -6.66133814775e-16 6.66133814775e-16" xyz="3.33066907388e-16 0.0513499999996 6.42646731943e-13" />
+      <geometry>
+        <cylinder length="0.0725" radius="0.03825" />
+      </geometry>
+    </collision>
+    <collision name="fl_thigh_joint_link_upper_collision">
+      <origin rpy="-0.0950458131416 -0.334662018467 0.0160659810863" xyz="-0.0171484298618 0.0891799999996 0.0490910516626" />
+      <geometry>
+        <box size="0.04 0.035 0.104420350507" />
+      </geometry>
+    </collision>
+    <collision name="fl_thigh_joint_link_lower_collision">
+      <origin rpy="-0.0950458131416 -0.334662018467 0.0160659810863" xyz="-0.050126179596 0.0981799999996 0.143496920243" />
+      <geometry>
+        <box size="0.03 0.035 0.0963880158526" />
+      </geometry>
+    </collision>
+    <collision name="fl_thigh_joint_distal_collision">
+      <origin rpy="-1.57079632679 0 0" xyz="-0.0659554994684 0.1025 0.188811737162" />
+      <geometry>
+        <cylinder length="0.035" radius="0.0175" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fl_thigh_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0597 0.0175 -7.22477633275e-14" />
+    <parent link="fl_hip_joint" />
+    <child link="fl_thigh_joint" />
+    <axis xyz="0 1 0" />
+    <limit effort="19.94" lower="-3.35" upper="0.35" velocity="24.18" />
+  </joint>
+  <link name="fl_calf_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00916743614408 -6.95639828167e-05 -0.0712436004686" />
+      <mass value="0.1984" />
+      <inertia ixx="0.000942189204847" ixy="-7.5025920592e-08" ixz="6.57738459657e-05" iyy="0.000955713199686" iyz="-1.37750734707e-07" izz="4.08447591195e-05" />
+    </inertial>
+    <visual name="fl_calf_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_calf_joint_color_00.STL" />
+      </geometry>
+      <material name="fl_calf_joint_visual_00_material" />
+    </visual>
+    <visual name="fl_calf_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_calf_joint_color_01.STL" />
+      </geometry>
+      <material name="fl_calf_joint_visual_01_material" />
+    </visual>
+    <visual name="fl_calf_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_calf_joint_color_02.STL" />
+      </geometry>
+      <material name="fl_calf_joint_visual_02_material" />
+    </visual>
+    <visual name="fl_calf_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_calf_joint_color_03.STL" />
+      </geometry>
+      <material name="fl_calf_joint_visual_03_material" />
+    </visual>
+    <collision name="fl_calf_joint_proximal_collision">
+      <origin rpy="-1.57079632679 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.036" radius="0.018" />
+      </geometry>
+    </collision>
+    <collision name="fl_calf_joint_link_upper_collision">
+      <origin rpy="-3.14109294602 0.086399610594 -3.13003262178" xyz="0.00433329668688 2.49999999999e-05 -0.0500292561044" />
+      <geometry>
+        <box size="0.022 0.03 0.100433152924" />
+      </geometry>
+    </collision>
+    <collision name="fl_calf_joint_link_lower_collision">
+      <origin rpy="-3.14109294602 0.086399610594 -3.13003262178" xyz="0.0120465647895 6.94999999998e-05 -0.13908133197" />
+      <geometry>
+        <box size="0.019 0.03 0.0783378592804" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fl_calf_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="-0.0659554994684 0.1025 0.188811737162" />
+    <parent link="fl_thigh_joint" />
+    <child link="fl_calf_joint" />
+    <axis xyz="0 1 0" />
+    <limit effort="61.0" lower="0.0" upper="2.119891171751895" velocity="7.745" />
+  </joint>
+  <link name="fl_foot_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0267283122653 -0.000832213286557 -0.00741095046825" />
+      <mass value="0.0611" />
+      <inertia ixx="1.49402896482e-05" ixy="4.30868532727e-07" ixz="-4.27227762908e-07" iyy="1.619393804e-05" iyz="6.39926129397e-07" izz="1.43037492231e-05" />
+    </inertial>
+    <visual name="fl_foot_link_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fl_foot_link_color_00.STL" />
+      </geometry>
+      <material name="fl_foot_link_visual_00_material" />
+    </visual>
+    <collision name="fl_foot_link_main_contact">
+      <origin rpy="0 0 0" xyz="-0.0232466845314 2.77555756156e-17 -0.0144242060298" />
+      <geometry>
+        <sphere radius="0.0195" />
+      </geometry>
+    </collision>
+    <collision name="fl_foot_link_front_contact">
+      <origin rpy="0 0 0" xyz="-0.0337671773651 2.77555756156e-17 -0.00558018168924" />
+      <geometry>
+        <sphere radius="0.0195" />
+      </geometry>
+    </collision>
+    <collision name="fl_foot_link_rear_clearance">
+      <origin rpy="0 0 0" xyz="-0.0150988505211 0 0.00224158714763" />
+      <geometry>
+        <sphere radius="0.01425" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fl_foot_link" type="fixed" dont_collapse="true">
+    <origin rpy="0 0 0" xyz="0.0173331867475 9.99999999997e-05 -0.200117024418" />
+    <parent link="fl_calf_joint" />
+    <child link="fl_foot_link" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <link name="fr_hip_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0548142007942 0.00616245480357 2.62082301032e-11" />
+      <mass value="0.5946" />
+      <inertia ixx="0.000388046027106" ixy="-8.39394069653e-06" ixz="2.57820944364e-13" iyy="0.000461794808348" iyz="-4.35608058107e-13" izz="0.000489164304753" />
+    </inertial>
+    <visual name="fr_hip_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_hip_joint_color_00.STL" />
+      </geometry>
+      <material name="fr_hip_joint_visual_00_material" />
+    </visual>
+    <visual name="fr_hip_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_hip_joint_color_01.STL" />
+      </geometry>
+      <material name="fr_hip_joint_visual_01_material" />
+    </visual>
+    <visual name="fr_hip_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_hip_joint_color_02.STL" />
+      </geometry>
+      <material name="fr_hip_joint_visual_02_material" />
+    </visual>
+    <visual name="fr_hip_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_hip_joint_color_03.STL" />
+      </geometry>
+      <material name="fr_hip_joint_visual_03_material" />
+    </visual>
+    <collision name="fr_hip_joint_motor_collision">
+      <origin rpy="1.57079632679 1.55431223448e-15 1.44328993201e-15" xyz="0.0597 0.0109 2.24818164085e-14" />
+      <geometry>
+        <cylinder length="0.063" radius="0.03825" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fr_hip_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="0.165 -0.053 -5.69197466938e-14" />
+    <parent link="base_link" />
+    <child link="fr_hip_joint" />
+    <axis xyz="1 0 0" />
+    <limit effort="19.94" lower="-0.7" upper="0.7" velocity="24.18" />
+  </joint>
+  <link name="fr_thigh_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00523621329411 -0.0725859373936 0.0251946781753" />
+      <mass value="1.09034469134" />
+      <inertia ixx="0.00442938510412" ixy="-0.000187286003495" ixz="0.000716425888345" iyy="0.00383685360978" iyz="0.000815313202175" izz="0.00170922055121" />
+    </inertial>
+    <visual name="fr_thigh_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_thigh_joint_color_00.STL" />
+      </geometry>
+      <material name="fr_thigh_joint_visual_00_material" />
+    </visual>
+    <visual name="fr_thigh_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_thigh_joint_color_01.STL" />
+      </geometry>
+      <material name="fr_thigh_joint_visual_01_material" />
+    </visual>
+    <visual name="fr_thigh_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_thigh_joint_color_02.STL" />
+      </geometry>
+      <material name="fr_thigh_joint_visual_02_material" />
+    </visual>
+    <visual name="fr_thigh_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_thigh_joint_color_03.STL" />
+      </geometry>
+      <material name="fr_thigh_joint_visual_03_material" />
+    </visual>
+    <visual name="fr_thigh_joint_visual_04">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_thigh_joint_color_04.STL" />
+      </geometry>
+      <material name="fr_thigh_joint_visual_04_material" />
+    </visual>
+    <visual name="fr_thigh_joint_visual_05">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_thigh_joint_color_05.STL" />
+      </geometry>
+      <material name="fr_thigh_joint_visual_05_material" />
+    </visual>
+    <visual name="fr_thigh_joint_visual_06">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_thigh_joint_color_06.STL" />
+      </geometry>
+      <material name="fr_thigh_joint_visual_06_material" />
+    </visual>
+    <visual name="fr_thigh_joint_visual_07">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_thigh_joint_color_07.STL" />
+      </geometry>
+      <material name="fr_thigh_joint_visual_07_material" />
+    </visual>
+    <collision name="fr_thigh_joint_motor_collision">
+      <origin rpy="1.57079632679 -8.881784197e-16 -9.99200722163e-16" xyz="-1.33226762955e-15 -0.0513500000004 -3.7131961117e-13" />
+      <geometry>
+        <cylinder length="0.0725" radius="0.03825" />
+      </geometry>
+    </collision>
+    <collision name="fr_thigh_joint_link_upper_collision">
+      <origin rpy="0.0950458131416 -0.334662018467 -0.0160659810863" xyz="-0.0171484298618 -0.0891800000004 0.0490910516616" />
+      <geometry>
+        <box size="0.04 0.035 0.104420350507" />
+      </geometry>
+    </collision>
+    <collision name="fr_thigh_joint_link_lower_collision">
+      <origin rpy="0.0950458131416 -0.334662018467 -0.0160659810863" xyz="-0.050126179596 -0.0981800000004 0.143496920242" />
+      <geometry>
+        <box size="0.03 0.035 0.0963880158526" />
+      </geometry>
+    </collision>
+    <collision name="fr_thigh_joint_distal_collision">
+      <origin rpy="-1.57079632679 0 0" xyz="-0.0659554994684 -0.1025 0.188811737161" />
+      <geometry>
+        <cylinder length="0.035" radius="0.0175" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fr_thigh_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0597 -0.0175 4.64905891562e-14" />
+    <parent link="fr_hip_joint" />
+    <child link="fr_thigh_joint" />
+    <axis xyz="0 1 0" />
+    <limit effort="19.94" lower="-3.35" upper="0.35" velocity="24.18" />
+  </joint>
+  <link name="fr_calf_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00916743614408 4.16405148916e-05 -0.0712436004686" />
+      <mass value="0.1984" />
+      <inertia ixx="0.000942189820922" ixy="1.90006658999e-08" ixz="6.57738459657e-05" iyy="0.000955713199686" iyz="5.20814083562e-07" izz="4.08453751942e-05" />
+    </inertial>
+    <visual name="fr_calf_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_calf_joint_color_00.STL" />
+      </geometry>
+      <material name="fr_calf_joint_visual_00_material" />
+    </visual>
+    <visual name="fr_calf_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_calf_joint_color_01.STL" />
+      </geometry>
+      <material name="fr_calf_joint_visual_01_material" />
+    </visual>
+    <visual name="fr_calf_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_calf_joint_color_02.STL" />
+      </geometry>
+      <material name="fr_calf_joint_visual_02_material" />
+    </visual>
+    <visual name="fr_calf_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_calf_joint_color_03.STL" />
+      </geometry>
+      <material name="fr_calf_joint_visual_03_material" />
+    </visual>
+    <collision name="fr_calf_joint_proximal_collision">
+      <origin rpy="-1.57079632679 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.036" radius="0.018" />
+      </geometry>
+    </collision>
+    <collision name="fr_calf_joint_link_upper_collision">
+      <origin rpy="-3.14109294602 0.086399610594 -3.13003262178" xyz="0.00433329668688 2.49999999999e-05 -0.0500292561044" />
+      <geometry>
+        <box size="0.022 0.03 0.100433152924" />
+      </geometry>
+    </collision>
+    <collision name="fr_calf_joint_link_lower_collision">
+      <origin rpy="-3.14109294602 0.086399610594 -3.13003262178" xyz="0.0120465647895 6.94999999997e-05 -0.13908133197" />
+      <geometry>
+        <box size="0.019 0.03 0.0783378592803" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fr_calf_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="-0.0659554994684 -0.1025 0.188811737161" />
+    <parent link="fr_thigh_joint" />
+    <child link="fr_calf_joint" />
+    <axis xyz="0 1 0" />
+    <limit effort="61.0" lower="0.0" upper="2.119891171751895" velocity="7.745" />
+  </joint>
+  <link name="fr_foot_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0267283122653 0.000832250286883 -0.00741095046825" />
+      <mass value="0.0611" />
+      <inertia ixx="1.49402858853e-05" ixy="-4.30896558466e-07" ixz="-4.27227762908e-07" iyy="1.619393804e-05" iyz="-6.39938181442e-07" izz="1.43037454603e-05" />
+    </inertial>
+    <visual name="fr_foot_link_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/fr_foot_link_color_00.STL" />
+      </geometry>
+      <material name="fr_foot_link_visual_00_material" />
+    </visual>
+    <collision name="fr_foot_link_main_contact">
+      <origin rpy="0 0 0" xyz="-0.0232466845314 2.77555756156e-17 -0.0144242060298" />
+      <geometry>
+        <sphere radius="0.0195" />
+      </geometry>
+    </collision>
+    <collision name="fr_foot_link_front_contact">
+      <origin rpy="0 0 0" xyz="-0.0337671773651 2.77555756156e-17 -0.00558018168924" />
+      <geometry>
+        <sphere radius="0.0195" />
+      </geometry>
+    </collision>
+    <collision name="fr_foot_link_rear_clearance">
+      <origin rpy="0 0 0" xyz="-0.0150988505211 0 0.00224158714763" />
+      <geometry>
+        <sphere radius="0.01425" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="fr_foot_link" type="fixed" dont_collapse="true">
+    <origin rpy="0 0 0" xyz="0.0173331867475 9.99999999995e-05 -0.200117024418" />
+    <parent link="fr_calf_joint" />
+    <child link="fr_foot_link" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <link name="rl_hip_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0548142007942 -0.0061624548035 2.6129539858e-11" />
+      <mass value="0.5946" />
+      <inertia ixx="0.000388046027106" ixy="-8.39394069653e-06" ixz="-2.57807103951e-13" iyy="0.000461794808348" iyz="4.3565429919e-13" izz="0.000489164304753" />
+    </inertial>
+    <visual name="rl_hip_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_hip_joint_color_00.STL" />
+      </geometry>
+      <material name="rl_hip_joint_visual_00_material" />
+    </visual>
+    <visual name="rl_hip_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_hip_joint_color_01.STL" />
+      </geometry>
+      <material name="rl_hip_joint_visual_01_material" />
+    </visual>
+    <visual name="rl_hip_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_hip_joint_color_02.STL" />
+      </geometry>
+      <material name="rl_hip_joint_visual_02_material" />
+    </visual>
+    <visual name="rl_hip_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_hip_joint_color_03.STL" />
+      </geometry>
+      <material name="rl_hip_joint_visual_03_material" />
+    </visual>
+    <collision name="rl_hip_joint_motor_collision">
+      <origin rpy="-1.5707963268 -1.33226762955e-15 1.55431223448e-15" xyz="-0.0597 -0.0109 -4.82159645543e-14" />
+      <geometry>
+        <cylinder length="0.063" radius="0.03825" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rl_hip_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="-0.165 0.053 -5.75858805085e-14" />
+    <parent link="base_link" />
+    <child link="rl_hip_joint" />
+    <axis xyz="1 0 0" />
+    <limit effort="19.94" lower="-0.7" upper="0.7" velocity="24.18" />
+  </joint>
+  <link name="rl_thigh_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00429165042961 0.0725858427381 0.0254854676743" />
+      <mass value="1.09034469134" />
+      <inertia ixx="0.00449502753663" ixy="0.0001570032166" ixz="0.000662459554847" iyy="0.0038803972616" iyz="-0.000829742700691" izz="0.00168710343895" />
+    </inertial>
+    <visual name="rl_thigh_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_thigh_joint_color_00.STL" />
+      </geometry>
+      <material name="rl_thigh_joint_visual_00_material" />
+    </visual>
+    <visual name="rl_thigh_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_thigh_joint_color_01.STL" />
+      </geometry>
+      <material name="rl_thigh_joint_visual_01_material" />
+    </visual>
+    <visual name="rl_thigh_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_thigh_joint_color_02.STL" />
+      </geometry>
+      <material name="rl_thigh_joint_visual_02_material" />
+    </visual>
+    <visual name="rl_thigh_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_thigh_joint_color_03.STL" />
+      </geometry>
+      <material name="rl_thigh_joint_visual_03_material" />
+    </visual>
+    <visual name="rl_thigh_joint_visual_04">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_thigh_joint_color_04.STL" />
+      </geometry>
+      <material name="rl_thigh_joint_visual_04_material" />
+    </visual>
+    <visual name="rl_thigh_joint_visual_05">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_thigh_joint_color_05.STL" />
+      </geometry>
+      <material name="rl_thigh_joint_visual_05_material" />
+    </visual>
+    <visual name="rl_thigh_joint_visual_06">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_thigh_joint_color_06.STL" />
+      </geometry>
+      <material name="rl_thigh_joint_visual_06_material" />
+    </visual>
+    <collision name="rl_thigh_joint_motor_collision">
+      <origin rpy="-1.57079632679 6.66133814775e-16 -6.66133814775e-16" xyz="3.16413562018e-15 0.0513499999996 6.48184868364e-13" />
+      <geometry>
+        <cylinder length="0.0725" radius="0.03825" />
+      </geometry>
+    </collision>
+    <collision name="rl_thigh_joint_link_upper_collision">
+      <origin rpy="-0.0950458131416 -0.334662018467 0.0160659810863" xyz="-0.0171484298618 0.0891799999996 0.0490910516626" />
+      <geometry>
+        <box size="0.04 0.035 0.104420350507" />
+      </geometry>
+    </collision>
+    <collision name="rl_thigh_joint_link_lower_collision">
+      <origin rpy="-0.0950458131416 -0.334662018467 0.0160659810863" xyz="-0.050126179596 0.0981799999996 0.143496920243" />
+      <geometry>
+        <box size="0.03 0.035 0.0963880158526" />
+      </geometry>
+    </collision>
+    <collision name="rl_thigh_joint_distal_collision">
+      <origin rpy="-1.57079632679 0 0" xyz="-0.0659554994684 0.1025 0.188811737162" />
+      <geometry>
+        <cylinder length="0.035" radius="0.0175" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rl_thigh_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="-0.0597 0.0175 -7.22200077519e-14" />
+    <parent link="rl_hip_joint" />
+    <child link="rl_thigh_joint" />
+    <axis xyz="0 1 0" />
+    <limit effort="19.94" lower="-3.35" upper="0.35" velocity="24.18" />
+  </joint>
+  <link name="rl_calf_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00916743614408 -6.95639828167e-05 -0.0712436004686" />
+      <mass value="0.1984" />
+      <inertia ixx="0.000942189204847" ixy="-7.5025920592e-08" ixz="6.57738459657e-05" iyy="0.000955713199686" iyz="-1.37750734707e-07" izz="4.08447591195e-05" />
+    </inertial>
+    <visual name="rl_calf_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_calf_joint_color_00.STL" />
+      </geometry>
+      <material name="rl_calf_joint_visual_00_material" />
+    </visual>
+    <visual name="rl_calf_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_calf_joint_color_01.STL" />
+      </geometry>
+      <material name="rl_calf_joint_visual_01_material" />
+    </visual>
+    <visual name="rl_calf_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_calf_joint_color_02.STL" />
+      </geometry>
+      <material name="rl_calf_joint_visual_02_material" />
+    </visual>
+    <visual name="rl_calf_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_calf_joint_color_03.STL" />
+      </geometry>
+      <material name="rl_calf_joint_visual_03_material" />
+    </visual>
+    <collision name="rl_calf_joint_proximal_collision">
+      <origin rpy="-1.57079632679 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.036" radius="0.018" />
+      </geometry>
+    </collision>
+    <collision name="rl_calf_joint_link_upper_collision">
+      <origin rpy="-3.14109294602 0.086399610594 -3.13003262178" xyz="0.00433329668688 2.50000000001e-05 -0.0500292561044" />
+      <geometry>
+        <box size="0.022 0.03 0.100433152924" />
+      </geometry>
+    </collision>
+    <collision name="rl_calf_joint_link_lower_collision">
+      <origin rpy="-3.14109294602 0.086399610594 -3.13003262178" xyz="0.0120465647895 6.95000000001e-05 -0.13908133197" />
+      <geometry>
+        <box size="0.019 0.03 0.0783378592803" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rl_calf_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="-0.0659554994684 0.1025 0.188811737162" />
+    <parent link="rl_thigh_joint" />
+    <child link="rl_calf_joint" />
+    <axis xyz="0 1 0" />
+    <limit effort="61.0" lower="0.0" upper="2.119891171751915" velocity="7.745" />
+  </joint>
+  <link name="rl_foot_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0267283122653 -0.000832213286557 -0.00741095046825" />
+      <mass value="0.0611" />
+      <inertia ixx="1.49402896482e-05" ixy="4.30868532727e-07" ixz="-4.27227762908e-07" iyy="1.619393804e-05" iyz="6.39926129397e-07" izz="1.43037492231e-05" />
+    </inertial>
+    <visual name="rl_foot_link_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rl_foot_link_color_00.STL" />
+      </geometry>
+      <material name="rl_foot_link_visual_00_material" />
+    </visual>
+    <collision name="rl_foot_link_main_contact">
+      <origin rpy="0 0 0" xyz="-0.0232466845314 2.77555756156e-17 -0.0144242060298" />
+      <geometry>
+        <sphere radius="0.0195" />
+      </geometry>
+    </collision>
+    <collision name="rl_foot_link_front_contact">
+      <origin rpy="0 0 0" xyz="-0.0337671773651 2.77555756156e-17 -0.00558018168924" />
+      <geometry>
+        <sphere radius="0.0195" />
+      </geometry>
+    </collision>
+    <collision name="rl_foot_link_rear_clearance">
+      <origin rpy="0 0 0" xyz="-0.0150988505211 0 0.00224158714763" />
+      <geometry>
+        <sphere radius="0.01425" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rl_foot_link" type="fixed" dont_collapse="true">
+    <origin rpy="0 0 0" xyz="0.0173331867475 0.0001 -0.200117024418" />
+    <parent link="rl_calf_joint" />
+    <child link="rl_foot_link" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <link name="rr_hip_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0548142007942 0.00616245480357 -2.61543396334e-11" />
+      <mass value="0.5946" />
+      <inertia ixx="0.000388046027106" ixy="8.39394069653e-06" ixz="2.57806444186e-13" iyy="0.000461794808348" iyz="4.35654434095e-13" izz="0.000489164304753" />
+    </inertial>
+    <visual name="rr_hip_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_hip_joint_color_00.STL" />
+      </geometry>
+      <material name="rr_hip_joint_visual_00_material" />
+    </visual>
+    <visual name="rr_hip_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_hip_joint_color_01.STL" />
+      </geometry>
+      <material name="rr_hip_joint_visual_01_material" />
+    </visual>
+    <visual name="rr_hip_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_hip_joint_color_02.STL" />
+      </geometry>
+      <material name="rr_hip_joint_visual_02_material" />
+    </visual>
+    <visual name="rr_hip_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_hip_joint_color_03.STL" />
+      </geometry>
+      <material name="rr_hip_joint_visual_03_material" />
+    </visual>
+    <collision name="rr_hip_joint_motor_collision">
+      <origin rpy="1.57079632679 1.33226762955e-15 1.33226762955e-15" xyz="-0.0597 0.0109 2.33832397889e-14" />
+      <geometry>
+        <cylinder length="0.063" radius="0.03825" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rr_hip_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="-0.165 -0.053 -5.75858805085e-14" />
+    <parent link="base_link" />
+    <child link="rr_hip_joint" />
+    <axis xyz="1 0 0" />
+    <limit effort="19.94" lower="-0.7" upper="0.7" velocity="24.18" />
+  </joint>
+  <link name="rr_thigh_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.00523621329346 -0.0725859373936 0.0251946781753" />
+      <mass value="1.09034469134" />
+      <inertia ixx="0.00442938510412" ixy="-0.000187286003495" ixz="0.000716425888345" iyy="0.00383685360978" iyz="0.000815313202175" izz="0.00170922055121" />
+    </inertial>
+    <visual name="rr_thigh_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_thigh_joint_color_00.STL" />
+      </geometry>
+      <material name="rr_thigh_joint_visual_00_material" />
+    </visual>
+    <visual name="rr_thigh_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_thigh_joint_color_01.STL" />
+      </geometry>
+      <material name="rr_thigh_joint_visual_01_material" />
+    </visual>
+    <visual name="rr_thigh_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_thigh_joint_color_02.STL" />
+      </geometry>
+      <material name="rr_thigh_joint_visual_02_material" />
+    </visual>
+    <visual name="rr_thigh_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_thigh_joint_color_03.STL" />
+      </geometry>
+      <material name="rr_thigh_joint_visual_03_material" />
+    </visual>
+    <visual name="rr_thigh_joint_visual_04">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_thigh_joint_color_04.STL" />
+      </geometry>
+      <material name="rr_thigh_joint_visual_04_material" />
+    </visual>
+    <visual name="rr_thigh_joint_visual_05">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_thigh_joint_color_05.STL" />
+      </geometry>
+      <material name="rr_thigh_joint_visual_05_material" />
+    </visual>
+    <visual name="rr_thigh_joint_visual_06">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_thigh_joint_color_06.STL" />
+      </geometry>
+      <material name="rr_thigh_joint_visual_06_material" />
+    </visual>
+    <visual name="rr_thigh_joint_visual_07">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_thigh_joint_color_07.STL" />
+      </geometry>
+      <material name="rr_thigh_joint_visual_07_material" />
+    </visual>
+    <collision name="rr_thigh_joint_motor_collision">
+      <origin rpy="1.57079632679 6.66133814775e-16 6.66133814775e-16" xyz="6.42180753019e-13 -0.0513500000004 -3.66245592187e-13" />
+      <geometry>
+        <cylinder length="0.0725" radius="0.03825" />
+      </geometry>
+    </collision>
+    <collision name="rr_thigh_joint_link_upper_collision">
+      <origin rpy="0.0950458131415 -0.334662018467 -0.0160659810863" xyz="-0.0171484298611 -0.0891800000004 0.0490910516616" />
+      <geometry>
+        <box size="0.04 0.035 0.104420350507" />
+      </geometry>
+    </collision>
+    <collision name="rr_thigh_joint_link_lower_collision">
+      <origin rpy="0.0950458131415 -0.334662018467 -0.0160659810863" xyz="-0.0501261795953 -0.0981800000004 0.143496920242" />
+      <geometry>
+        <box size="0.03 0.035 0.0963880158526" />
+      </geometry>
+    </collision>
+    <collision name="rr_thigh_joint_distal_collision">
+      <origin rpy="-1.57079632679 0 0" xyz="-0.0659554994677 -0.1025 0.188811737161" />
+      <geometry>
+        <cylinder length="0.035" radius="0.0175" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rr_thigh_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="-0.0597 -0.0175 4.73857064698e-14" />
+    <parent link="rr_hip_joint" />
+    <child link="rr_thigh_joint" />
+    <axis xyz="0 1 0" />
+    <limit effort="19.94" lower="-3.35" upper="0.35" velocity="24.18" />
+  </joint>
+  <link name="rr_calf_joint">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00916743614408 4.16405148916e-05 -0.0712436004686" />
+      <mass value="0.1984" />
+      <inertia ixx="0.000942189820922" ixy="1.90006658998e-08" ixz="6.57738459657e-05" iyy="0.000955713199686" iyz="5.20814083562e-07" izz="4.08453751942e-05" />
+    </inertial>
+    <visual name="rr_calf_joint_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_calf_joint_color_00.STL" />
+      </geometry>
+      <material name="rr_calf_joint_visual_00_material" />
+    </visual>
+    <visual name="rr_calf_joint_visual_01">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_calf_joint_color_01.STL" />
+      </geometry>
+      <material name="rr_calf_joint_visual_01_material" />
+    </visual>
+    <visual name="rr_calf_joint_visual_02">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_calf_joint_color_02.STL" />
+      </geometry>
+      <material name="rr_calf_joint_visual_02_material" />
+    </visual>
+    <visual name="rr_calf_joint_visual_03">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_calf_joint_color_03.STL" />
+      </geometry>
+      <material name="rr_calf_joint_visual_03_material" />
+    </visual>
+    <collision name="rr_calf_joint_proximal_collision">
+      <origin rpy="-1.57079632679 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.036" radius="0.018" />
+      </geometry>
+    </collision>
+    <collision name="rr_calf_joint_link_upper_collision">
+      <origin rpy="-3.14109294602 0.086399610594 -3.13003262178" xyz="0.00433329668688 2.5e-05 -0.0500292561044" />
+      <geometry>
+        <box size="0.022 0.03 0.100433152924" />
+      </geometry>
+    </collision>
+    <collision name="rr_calf_joint_link_lower_collision">
+      <origin rpy="-3.14109294602 0.086399610594 -3.13003262178" xyz="0.0120465647895 6.95e-05 -0.13908133197" />
+      <geometry>
+        <box size="0.019 0.03 0.0783378592804" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rr_calf_joint" type="revolute">
+    <origin rpy="0 0 0" xyz="-0.0659554994677 -0.1025 0.188811737161" />
+    <parent link="rr_thigh_joint" />
+    <child link="rr_calf_joint" />
+    <axis xyz="0 1 0" />
+    <limit effort="61.0" lower="0.0" upper="2.119891171751915" velocity="7.745" />
+  </joint>
+  <link name="rr_foot_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0267283122653 0.000832250286883 -0.00741095046825" />
+      <mass value="0.0611" />
+      <inertia ixx="1.49402858853e-05" ixy="-4.30896558466e-07" ixz="-4.27227762908e-07" iyy="1.619393804e-05" iyz="-6.39938181442e-07" izz="1.43037454603e-05" />
+    </inertial>
+    <visual name="rr_foot_link_visual_00">
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/rr_foot_link_color_00.STL" />
+      </geometry>
+      <material name="rr_foot_link_visual_00_material" />
+    </visual>
+    <collision name="rr_foot_link_main_contact">
+      <origin rpy="0 0 0" xyz="-0.0232466845314 0 -0.0144242060298" />
+      <geometry>
+        <sphere radius="0.0195" />
+      </geometry>
+    </collision>
+    <collision name="rr_foot_link_front_contact">
+      <origin rpy="0 0 0" xyz="-0.0337671773651 0 -0.00558018168924" />
+      <geometry>
+        <sphere radius="0.0195" />
+      </geometry>
+    </collision>
+    <collision name="rr_foot_link_rear_clearance">
+      <origin rpy="0 0 0" xyz="-0.0150988505211 0 0.00224158714763" />
+      <geometry>
+        <sphere radius="0.01425" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rr_foot_link" type="fixed" dont_collapse="true">
+    <origin rpy="0 0 0" xyz="0.0173331867475 0.0001 -0.200117024418" />
+    <parent link="rr_calf_joint" />
+    <child link="rr_foot_link" />
+    <axis xyz="1 0 0" />
+  </joint>
+  <!-- MID360 assembly: mount + cover 0.153 kg, sensor 0.270 kg. The lidar frame is the housing centre, not a calibrated measurement frame. -->
+  <link name="mid360_head_struct">
+    <inertial>
+      <origin xyz="0.208085 -0.000034 0.087006" rpy="0 0 0" />
+      <mass value="0.153" />
+      <inertia ixx="0.00017906049" ixy="-7.191e-08" ixz="-1.765161e-05" iyy="0.00018027072" iyz="4.131e-08" izz="0.00018820683" />
+    </inertial>
+    <visual name="mid360_head_struct_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/mid360_head_struct.STL" />
+      </geometry>
+      <material name="mid360_struct_material" />
+    </visual>
+    <collision name="mid360_head_struct_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/mid360_head_struct.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="mid360_head_struct_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="mid360_head_struct" />
+  </joint>
+  <link name="lidar_link">
+    <inertial>
+      <origin xyz="0.00511357357666664 2.01766666666667e-06 -0.000876331013000012" rpy="0 0 0" />
+      <mass value="0.27" />
+      <inertia ixx="0.000128187824576332" ixy="7.89544309766067e-09" ixz="3.96310807914679e-06" iyy="0.000135958901553509" iyz="-5.25672466499203e-09" izz="0.000132492508595053" />
+    </inertial>
+    <visual name="mid360_sensor_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/visual/mid360_sensor.STL" />
+      </geometry>
+      <material name="mid360_body_material" />
+    </visual>
+    <collision name="mid360_sensor_collision">
+      <origin xyz="0.01 0 0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.05600410372" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lidar_joint" type="fixed">
+    <origin xyz="0.2072457269 0 0.09034308233" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="lidar_link" />
+  </joint>
+</robot>
