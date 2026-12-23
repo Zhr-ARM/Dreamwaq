@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mujoco model="cdut_dog_slopes">
+  <include file="../robots/rcdog.xml" />
+  <statistic center="0 0 0.35" extent="2.5" />
+  <option timestep="0.002" gravity="0 0 -9.81" />
+  <worldbody>
+    <light pos="0 0 8" directional="true" dir="0 0 -1" />
+    <geom name="floor" type="plane" size="40 40 0.05" pos="0 0 0" rgba="0.86 0.88 0.90 1" friction="1.0 0.05 0.05" />
+
+    <!-- +X: 12 deg (0.20944 rad) ramp up + platform + down (rcdog.xml forces angle="radian") -->
+    <geom name="r12_up"  type="box" pos="2.2 0 0.172" euler="0 -0.20944 0" size="1.2 1.4 0.05" rgba="0.45 0.72 0.48 1" friction="1.0 0.05 0.05" />
+    <geom name="r12_top" type="box" pos="4.0 0 0.420"                      size="0.7 1.4 0.05" rgba="0.38 0.65 0.42 1" friction="1.0 0.05 0.05" />
+    <geom name="r12_dn"  type="box" pos="5.8 0 0.172" euler="0  0.20944 0" size="1.2 1.4 0.05" rgba="0.45 0.72 0.48 1" friction="1.0 0.05 0.05" />
+
+    <!-- -X: 18 deg (0.31416 rad) steep ramp up + platform + down -->
+    <geom name="r18_up"  type="box" pos="-2.2 0 0.282" euler="0  0.31416 0" size="1.2 1.4 0.05" rgba="0.78 0.62 0.32 1" friction="1.0 0.05 0.05" />
+    <geom name="r18_top" type="box" pos="-4.0 0 0.650"                     size="0.7 1.4 0.05" rgba="0.70 0.54 0.26 1" friction="1.0 0.05 0.05" />
+    <geom name="r18_dn"  type="box" pos="-5.8 0 0.282" euler="0 -0.31416 0" size="1.2 1.4 0.05" rgba="0.78 0.62 0.32 1" friction="1.0 0.05 0.05" />
+
+    <!-- +Y: 10 deg (0.17453 rad) side-slope (roll perturbation) -->
+    <geom name="side_slope" type="box" pos="0 2.6 0.12" euler="0.17453 0 0" size="2.0 1.2 0.05" rgba="0.50 0.65 0.80 1" friction="1.0 0.05 0.05" />
+  </worldbody>
+</mujoco>

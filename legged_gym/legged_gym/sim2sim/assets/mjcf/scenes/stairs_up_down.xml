@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mujoco model="cdut_dog_stairs">
+  <include file="../robots/rcdog.xml" />
+  <statistic center="0 0 0.35" extent="2.5" />
+  <option timestep="0.002" gravity="0 0 -9.81" />
+  <worldbody>
+    <light pos="0 0 8" directional="true" dir="0 0 -1" />
+    <geom name="floor" type="plane" size="40 40 0.05" pos="0 0 0" rgba="0.86 0.88 0.90 1" friction="1.0 0.05 0.05" />
+
+    <!-- +X: 10cm stairs up & down -->
+    <geom name="s10_u1" type="box" pos="1.50 0 0.05" size="0.16 1.5 0.05" rgba="0.38 0.58 0.80 1" friction="1.0 0.05 0.05" />
+    <geom name="s10_u2" type="box" pos="1.82 0 0.10" size="0.16 1.5 0.10" rgba="0.34 0.54 0.76 1" friction="1.0 0.05 0.05" />
+    <geom name="s10_u3" type="box" pos="2.14 0 0.15" size="0.16 1.5 0.15" rgba="0.30 0.50 0.72 1" friction="1.0 0.05 0.05" />
+    <geom name="s10_u4" type="box" pos="2.46 0 0.20" size="0.16 1.5 0.20" rgba="0.26 0.46 0.68 1" friction="1.0 0.05 0.05" />
+    <geom name="s10_u5" type="box" pos="2.78 0 0.25" size="0.16 1.5 0.25" rgba="0.22 0.42 0.64 1" friction="1.0 0.05 0.05" />
+    <geom name="s10_top" type="box" pos="3.64 0 0.25" size="0.70 1.5 0.25" rgba="0.20 0.38 0.60 1" friction="1.0 0.05 0.05" />
+    <geom name="s10_d1" type="box" pos="4.50 0 0.20" size="0.16 1.5 0.20" rgba="0.26 0.46 0.68 1" friction="1.0 0.05 0.05" />
+    <geom name="s10_d2" type="box" pos="4.82 0 0.15" size="0.16 1.5 0.15" rgba="0.30 0.50 0.72 1" friction="1.0 0.05 0.05" />
+    <geom name="s10_d3" type="box" pos="5.14 0 0.10" size="0.16 1.5 0.10" rgba="0.34 0.54 0.76 1" friction="1.0 0.05 0.05" />
+    <geom name="s10_d4" type="box" pos="5.46 0 0.05" size="0.16 1.5 0.05" rgba="0.38 0.58 0.80 1" friction="1.0 0.05 0.05" />
+
+    <!-- -X: Harder 14cm stairs up & down -->
+    <geom name="s14_u1" type="box" pos="-1.50 0 0.07" size="0.16 1.5 0.07" rgba="0.78 0.48 0.38 1" friction="1.0 0.05 0.05" />
+    <geom name="s14_u2" type="box" pos="-1.82 0 0.14" size="0.16 1.5 0.14" rgba="0.74 0.44 0.34 1" friction="1.0 0.05 0.05" />
+    <geom name="s14_u3" type="box" pos="-2.14 0 0.21" size="0.16 1.5 0.21" rgba="0.70 0.40 0.30 1" friction="1.0 0.05 0.05" />
+    <geom name="s14_u4" type="box" pos="-2.46 0 0.28" size="0.16 1.5 0.28" rgba="0.66 0.36 0.26 1" friction="1.0 0.05 0.05" />
+    <geom name="s14_top" type="box" pos="-3.32 0 0.28" size="0.70 1.5 0.28" rgba="0.62 0.32 0.22 1" friction="1.0 0.05 0.05" />
+    <geom name="s14_d1" type="box" pos="-4.18 0 0.21" size="0.16 1.5 0.21" rgba="0.70 0.40 0.30 1" friction="1.0 0.05 0.05" />
+    <geom name="s14_d2" type="box" pos="-4.50 0 0.14" size="0.16 1.5 0.14" rgba="0.74 0.44 0.34 1" friction="1.0 0.05 0.05" />
+    <geom name="s14_d3" type="box" pos="-4.82 0 0.07" size="0.16 1.5 0.07" rgba="0.78 0.48 0.38 1" friction="1.0 0.05 0.05" />
+  </worldbody>
+</mujoco>

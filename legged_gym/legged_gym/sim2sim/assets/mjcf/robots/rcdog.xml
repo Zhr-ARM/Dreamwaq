@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="rcdog_mid360">
+  <!-- MID360 13.5 kg. Inertials match cdut_dog_mid360.urdf. -->
+  <compiler angle="radian" autolimits="true" fusestatic="false" discardvisual="false" inertiafromgeom="false" strippath="false" />
+  <asset>
+    <mesh name="base_link_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_00.STL" inertia="shell" />
+    <mesh name="base_link_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_01.STL" inertia="shell" />
+    <mesh name="base_link_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_02.STL" inertia="shell" />
+    <mesh name="base_link_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_03.STL" inertia="shell" />
+    <mesh name="base_link_color_04" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_04.STL" inertia="shell" />
+    <mesh name="base_link_color_05" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_05.STL" inertia="shell" />
+    <mesh name="base_link_color_06" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_06.STL" inertia="shell" />
+    <mesh name="base_link_color_07" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_07.STL" inertia="shell" />
+    <mesh name="base_link_color_08" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_08.STL" inertia="shell" />
+    <mesh name="base_link_color_09" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_09.STL" inertia="shell" />
+    <mesh name="base_link_color_10" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_10.STL" inertia="shell" />
+    <mesh name="base_link_color_11" file="../../../../../resources/robots/cdut_dog/meshes/visual/base_link_color_11.STL" inertia="shell" />
+    <mesh name="fl_hip_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_hip_joint_color_00.STL" inertia="shell" />
+    <mesh name="fl_hip_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_hip_joint_color_01.STL" inertia="shell" />
+    <mesh name="fl_hip_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_hip_joint_color_02.STL" inertia="shell" />
+    <mesh name="fl_hip_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_hip_joint_color_03.STL" inertia="shell" />
+    <mesh name="fl_thigh_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_thigh_joint_color_00.STL" inertia="shell" />
+    <mesh name="fl_thigh_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_thigh_joint_color_01.STL" inertia="shell" />
+    <mesh name="fl_thigh_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_thigh_joint_color_02.STL" inertia="shell" />
+    <mesh name="fl_thigh_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_thigh_joint_color_03.STL" inertia="shell" />
+    <mesh name="fl_thigh_joint_color_04" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_thigh_joint_color_04.STL" inertia="shell" />
+    <mesh name="fl_thigh_joint_color_05" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_thigh_joint_color_05.STL" inertia="shell" />
+    <mesh name="fl_thigh_joint_color_06" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_thigh_joint_color_06.STL" inertia="shell" />
+    <mesh name="fl_calf_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_calf_joint_color_00.STL" inertia="shell" />
+    <mesh name="fl_calf_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_calf_joint_color_01.STL" inertia="shell" />
+    <mesh name="fl_calf_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_calf_joint_color_02.STL" inertia="shell" />
+    <mesh name="fl_calf_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_calf_joint_color_03.STL" inertia="shell" />
+    <mesh name="fl_foot_link_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/fl_foot_link_color_00.STL" inertia="shell" />
+    <mesh name="fr_hip_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_hip_joint_color_00.STL" inertia="shell" />
+    <mesh name="fr_hip_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_hip_joint_color_01.STL" inertia="shell" />
+    <mesh name="fr_hip_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_hip_joint_color_02.STL" inertia="shell" />
+    <mesh name="fr_hip_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_hip_joint_color_03.STL" inertia="shell" />
+    <mesh name="fr_thigh_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_thigh_joint_color_00.STL" inertia="shell" />
+    <mesh name="fr_thigh_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_thigh_joint_color_01.STL" inertia="shell" />
+    <mesh name="fr_thigh_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_thigh_joint_color_02.STL" inertia="shell" />
+    <mesh name="fr_thigh_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_thigh_joint_color_03.STL" inertia="shell" />
+    <mesh name="fr_thigh_joint_color_04" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_thigh_joint_color_04.STL" inertia="shell" />
+    <mesh name="fr_thigh_joint_color_05" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_thigh_joint_color_05.STL" inertia="shell" />
+    <mesh name="fr_thigh_joint_color_06" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_thigh_joint_color_06.STL" inertia="shell" />
+    <mesh name="fr_thigh_joint_color_07" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_thigh_joint_color_07.STL" inertia="shell" />
+    <mesh name="fr_calf_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_calf_joint_color_00.STL" inertia="shell" />
+    <mesh name="fr_calf_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_calf_joint_color_01.STL" inertia="shell" />
+    <mesh name="fr_calf_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_calf_joint_color_02.STL" inertia="shell" />
+    <mesh name="fr_calf_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_calf_joint_color_03.STL" inertia="shell" />
+    <mesh name="fr_foot_link_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/fr_foot_link_color_00.STL" inertia="shell" />
+    <mesh name="rl_hip_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_hip_joint_color_00.STL" inertia="shell" />
+    <mesh name="rl_hip_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_hip_joint_color_01.STL" inertia="shell" />
+    <mesh name="rl_hip_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_hip_joint_color_02.STL" inertia="shell" />
+    <mesh name="rl_hip_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_hip_joint_color_03.STL" inertia="shell" />
+    <mesh name="rl_thigh_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_thigh_joint_color_00.STL" inertia="shell" />
+    <mesh name="rl_thigh_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_thigh_joint_color_01.STL" inertia="shell" />
+    <mesh name="rl_thigh_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_thigh_joint_color_02.STL" inertia="shell" />
+    <mesh name="rl_thigh_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_thigh_joint_color_03.STL" inertia="shell" />
+    <mesh name="rl_thigh_joint_color_04" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_thigh_joint_color_04.STL" inertia="shell" />
+    <mesh name="rl_thigh_joint_color_05" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_thigh_joint_color_05.STL" inertia="shell" />
+    <mesh name="rl_thigh_joint_color_06" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_thigh_joint_color_06.STL" inertia="shell" />
+    <mesh name="rl_calf_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_calf_joint_color_00.STL" inertia="shell" />
+    <mesh name="rl_calf_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_calf_joint_color_01.STL" inertia="shell" />
+    <mesh name="rl_calf_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_calf_joint_color_02.STL" inertia="shell" />
+    <mesh name="rl_calf_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_calf_joint_color_03.STL" inertia="shell" />
+    <mesh name="rl_foot_link_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/rl_foot_link_color_00.STL" inertia="shell" />
+    <mesh name="rr_hip_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_hip_joint_color_00.STL" inertia="shell" />
+    <mesh name="rr_hip_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_hip_joint_color_01.STL" inertia="shell" />
+    <mesh name="rr_hip_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_hip_joint_color_02.STL" inertia="shell" />
+    <mesh name="rr_hip_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_hip_joint_color_03.STL" inertia="shell" />
+    <mesh name="rr_thigh_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_thigh_joint_color_00.STL" inertia="shell" />
+    <mesh name="rr_thigh_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_thigh_joint_color_01.STL" inertia="shell" />
+    <mesh name="rr_thigh_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_thigh_joint_color_02.STL" inertia="shell" />
+    <mesh name="rr_thigh_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_thigh_joint_color_03.STL" inertia="shell" />
+    <mesh name="rr_thigh_joint_color_04" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_thigh_joint_color_04.STL" inertia="shell" />
+    <mesh name="rr_thigh_joint_color_05" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_thigh_joint_color_05.STL" inertia="shell" />
+    <mesh name="rr_thigh_joint_color_06" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_thigh_joint_color_06.STL" inertia="shell" />
+    <mesh name="rr_thigh_joint_color_07" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_thigh_joint_color_07.STL" inertia="shell" />
+    <mesh name="rr_calf_joint_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_calf_joint_color_00.STL" inertia="shell" />
+    <mesh name="rr_calf_joint_color_01" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_calf_joint_color_01.STL" inertia="shell" />
+    <mesh name="rr_calf_joint_color_02" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_calf_joint_color_02.STL" inertia="shell" />
+    <mesh name="rr_calf_joint_color_03" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_calf_joint_color_03.STL" inertia="shell" />
+    <mesh name="rr_foot_link_color_00" file="../../../../../resources/robots/cdut_dog/meshes/visual/rr_foot_link_color_00.STL" inertia="shell" />
+    <mesh name="mid360_head_struct" file="../../../../../resources/robots/cdut_dog/meshes/visual/mid360_head_struct.STL" inertia="shell" />
+    <mesh name="mid360_sensor" file="../../../../../resources/robots/cdut_dog/meshes/visual/mid360_sensor.msh" inertia="shell" />
+  </asset>
+  <worldbody>
+    <body name="base_link" pos="0 0 0.37" quat="1 0 0 0">
+      <inertial mass="5.29922123464" pos="0.000140415344211 -0.000233629996556 0.00825825744817" fullinertia="0.0239200595754639 0.080022873577188 0.0942009367803631 3.19868450854678e-05 -0.000382966622513881 -5.26396278673761e-05" />
+      <joint name="floating_base" type="free" />
+      <geom name="base_link_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.96" density="0" mesh="base_link_color_00" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776470588235 0.780392156863 0.96862745098 1" density="0" mesh="base_link_color_01" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="base_link_color_02" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.250980392157 0.250980392157 0.250980392157 1" density="0" mesh="base_link_color_03" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_04" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941176471 0.752941176471 0.752941176471 1" density="0" mesh="base_link_color_04" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_05" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.525490196078 0.525490196078 0.525490196078 1" density="0" mesh="base_link_color_05" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.850980392157 0.850980392157 0.850980392157 1" density="0" mesh="base_link_color_06" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_07" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0 0.0156862745098 1" density="0" mesh="base_link_color_07" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_08" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.792156862745 0.819607843137 0.933333333333 1" density="0" mesh="base_link_color_08" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_09" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.909803921569 0.443137254902 0.0313725490196 1" density="0" mesh="base_link_color_09" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_10" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 0 0 1" density="0" mesh="base_link_color_10" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_link_visual_11" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.905882352941 1 0.972549019608 1" density="0" mesh="base_link_color_11" pos="0 0 0" quat="1 0 0 0" />
+      <geom name="base_main_collision" size="0.17120000017799999 0.10750000596049999 0.063400000147499996" pos="-4.51486070752e-13 1.8776646904e-14 0.0194000003412" type="box" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+      <body name="fl_hip_joint" pos="0.165 0.053 -5.53654344593e-14" quat="1 0 0 0">
+        <inertial mass="0.5946" pos="0.0548142007942 -0.0061624548035 -2.62339938271e-11" fullinertia="0.000388046027106 0.000461794808348 0.000489164304753 8.39394069653e-06 -2.57820926635e-13 -4.35608092366e-13" />
+        <joint name="fl_hip_joint" range="-0.7 0.7" actuatorfrcrange="-19.94 19.94" axis="1 0 0" limited="true" armature="0.0015" />
+        <geom name="fl_hip_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="fl_hip_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="fl_hip_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.905882352941 1 0.972549019608 1" density="0" mesh="fl_hip_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="fl_hip_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776470588235 0.780392156863 0.96862745098 1" density="0" mesh="fl_hip_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="fl_hip_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.96" density="0" mesh="fl_hip_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="fl_hip_joint_motor_collision" size="0.038249999999999999 0.0315" pos="0.0597 -0.0109 -4.824844968e-14" quat="0.70710678118474324 -0.70710678118835191 -8.6355085227792268e-16 7.8504622930206379e-17" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+        <body name="fl_thigh_joint" pos="0.0597 0.0175 -7.22477633275e-14" quat="1 0 0 0">
+          <inertial mass="1.09034469134" pos="-0.00429165042961 0.0725858427381 0.0254854676743" fullinertia="0.00449502753663 0.0038803972616 0.00168710343895 0.0001570032166 0.000662459554847 -0.000829742700691" />
+          <joint name="fl_thigh_joint" range="-3.35 0.35" actuatorfrcrange="-19.94 19.94" axis="0 1 0" limited="true" armature="0.0015" />
+          <geom name="fl_thigh_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="fl_thigh_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fl_thigh_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776470588235 0.780392156863 0.96862745098 1" density="0" mesh="fl_thigh_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fl_thigh_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.341176470588 0.360784313725 1 1" density="0" mesh="fl_thigh_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fl_thigh_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501960784314 0.501960784314 1 1" density="0" mesh="fl_thigh_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fl_thigh_joint_visual_04" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.77" density="0" mesh="fl_thigh_joint_color_04" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fl_thigh_joint_visual_05" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.96" density="0" mesh="fl_thigh_joint_color_05" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fl_thigh_joint_visual_06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941176471 0.752941176471 0.752941176471 1" density="0" mesh="fl_thigh_joint_color_06" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fl_thigh_joint_motor_collision" size="0.038249999999999999 0.036249999999999998" pos="3.33066907388e-16 0.0513499999996 6.42646731943e-13" quat="0.70710678118827874 -0.70710678118481629 -4.7102773760506611e-16 1.1532653396265429e-27" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="fl_thigh_joint_link_upper_collision" size="0.02 0.017500000000000002 0.052210175253500003" pos="-0.0171484298618 0.0891799999996 0.0490910516626" quat="0.98495134900954573 -0.045503617811199631 -0.16673410224176816 9.9694558164387104e-15" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="fl_thigh_joint_link_lower_collision" size="0.014999999999999999 0.017500000000000002 0.048194007926299999" pos="-0.050126179596 0.0981799999996 0.143496920243" quat="0.98495134900954573 -0.045503617811199631 -0.16673410224176816 9.9694558164387104e-15" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="fl_thigh_joint_distal_collision" size="0.017500000000000002 0.017500000000000002" pos="-0.0659554994684 0.1025 0.188811737162" quat="0.70710678118827874 -0.70710678118481629 0 0" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <body name="fl_calf_joint" pos="-0.0659554994684 0.1025 0.188811737162" quat="1 0 0 0">
+            <inertial mass="0.1984" pos="0.00916743614408 -6.95639828167e-05 -0.0712436004686" fullinertia="0.000942189204847 0.000955713199686 4.08447591195e-05 -7.5025920592e-08 6.57738459657e-05 -1.37750734707e-07" />
+            <joint name="fl_calf_joint" range="0.0 2.119891171751895" actuatorfrcrange="-61 61" axis="0 1 0" limited="true" armature="0.016" />
+            <geom name="fl_calf_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.77" density="0" mesh="fl_calf_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="fl_calf_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941176471 0.752941176471 0.752941176471 1" density="0" mesh="fl_calf_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="fl_calf_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="fl_calf_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="fl_calf_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501960784314 0.501960784314 1 1" density="0" mesh="fl_calf_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="fl_calf_joint_proximal_collision" size="0.017999999999999999 0.017999999999999999" quat="0.70710678118827874 -0.70710678118481629 0 0" type="cylinder" rgba="0.35 0.65 0.9 0.25" pos="0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <geom name="fl_calf_joint_link_upper_collision" size="0.010999999999999999 0.014999999999999999 0.050216576462" pos="0.00433329668688 2.49999999999e-05 -0.0500292561044" quat="0.043187089864179608 -0.0057638009123420911 0.9990503760412216 -7.0924803573582662e-13" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <geom name="fl_calf_joint_link_lower_collision" size="0.0094999999999999998 0.014999999999999999 0.039168929640200002" pos="0.0120465647895 6.94999999998e-05 -0.13908133197" quat="0.043187089864179608 -0.0057638009123420911 0.9990503760412216 -7.0924803573582662e-13" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <body name="fl_foot_link" pos="0.0173331867475 9.99999999997e-05 -0.200117024418" quat="1 0 0 0">
+              <inertial mass="0.0611" pos="-0.0267283122653 -0.000832213286557 -0.00741095046825" fullinertia="1.49402896482e-05 1.619393804e-05 1.43037492231e-05 4.30868532727e-07 -4.27227762908e-07 6.39926129397e-07" />
+              <geom name="fl_foot_link_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.792156862745 0.819607843137 0.933333333333 1" density="0" mesh="fl_foot_link_color_00" pos="0 0 0" quat="1 0 0 0" />
+              <geom name="fl_foot_link_main_contact" size="0.0195" pos="-0.0232466845314 2.77555756156e-17 -0.0144242060298" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+              <geom name="fl_foot_link_front_contact" size="0.0195" pos="-0.0337671773651 2.77555756156e-17 -0.00558018168924" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+              <geom name="fl_foot_link_rear_clearance" size="0.01425" pos="-0.0150988505211 0 0.00224158714763" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="fr_hip_joint" pos="0.165 -0.053 -5.69197466938e-14" quat="1 0 0 0">
+        <inertial mass="0.5946" pos="0.0548142007942 0.00616245480357 2.62082301032e-11" fullinertia="0.000388046027106 0.000461794808348 0.000489164304753 -8.39394069653e-06 2.57820944364e-13 -4.35608058107e-13" />
+        <joint name="fr_hip_joint" range="-0.7 0.7" actuatorfrcrange="-19.94 19.94" axis="1 0 0" limited="true" armature="0.0015" />
+        <geom name="fr_hip_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.96" density="0" mesh="fr_hip_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="fr_hip_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776470588235 0.780392156863 0.96862745098 1" density="0" mesh="fr_hip_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="fr_hip_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.905882352941 1 0.972549019608 1" density="0" mesh="fr_hip_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="fr_hip_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="fr_hip_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="fr_hip_joint_motor_collision" size="0.038249999999999999 0.0315" pos="0.0597 0.0109 2.24818164085e-14" quat="0.70710678118827874 0.70710678118481629 1.0598124096123787e-15 -3.9252311467145674e-17" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+        <body name="fr_thigh_joint" pos="0.0597 -0.0175 4.64905891562e-14" quat="1 0 0 0">
+          <inertial mass="1.09034469134" pos="-0.00523621329411 -0.0725859373936 0.0251946781753" fullinertia="0.00442938510412 0.00383685360978 0.00170922055121 -0.000187286003495 0.000716425888345 0.000815313202175" />
+          <joint name="fr_thigh_joint" range="-3.35 0.35" actuatorfrcrange="-19.94 19.94" axis="0 1 0" limited="true" armature="0.0015" />
+          <geom name="fr_thigh_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="fr_thigh_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fr_thigh_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.96" density="0" mesh="fr_thigh_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fr_thigh_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.792156862745 0.819607843137 0.933333333333 1" density="0" mesh="fr_thigh_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fr_thigh_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.77" density="0" mesh="fr_thigh_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fr_thigh_joint_visual_04" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776470588235 0.780392156863 0.96862745098 1" density="0" mesh="fr_thigh_joint_color_04" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fr_thigh_joint_visual_05" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501960784314 0.501960784314 1 1" density="0" mesh="fr_thigh_joint_color_05" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fr_thigh_joint_visual_06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.533333333333 0.0274509803922 1 1" density="0" mesh="fr_thigh_joint_color_06" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fr_thigh_joint_visual_07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941176471 0.752941176471 0.752941176471 1" density="0" mesh="fr_thigh_joint_color_07" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="fr_thigh_joint_motor_collision" size="0.038249999999999999 0.036249999999999998" pos="-1.33226762955e-15 -0.0513500000004 -3.7131961117e-13" quat="0.70710678118827874 0.70710678118481629 -6.6728929494059105e-16 -3.9252311468899361e-17" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="fr_thigh_joint_link_upper_collision" size="0.02 0.017500000000000002 0.052210175253500003" pos="-0.0171484298618 -0.0891800000004 0.0490910516616" quat="0.98495134900954573 0.045503617811199631 -0.16673410224176816 -9.9694558164387104e-15" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="fr_thigh_joint_link_lower_collision" size="0.014999999999999999 0.017500000000000002 0.048194007926299999" pos="-0.050126179596 -0.0981800000004 0.143496920242" quat="0.98495134900954573 0.045503617811199631 -0.16673410224176816 -9.9694558164387104e-15" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="fr_thigh_joint_distal_collision" size="0.017500000000000002 0.017500000000000002" pos="-0.0659554994684 -0.1025 0.188811737161" quat="0.70710678118827874 -0.70710678118481629 0 0" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <body name="fr_calf_joint" pos="-0.0659554994684 -0.1025 0.188811737161" quat="1 0 0 0">
+            <inertial mass="0.1984" pos="0.00916743614408 4.16405148916e-05 -0.0712436004686" fullinertia="0.000942189820922 0.000955713199686 4.08453751942e-05 1.90006658999e-08 6.57738459657e-05 5.20814083562e-07" />
+            <joint name="fr_calf_joint" range="0.0 2.119891171751895" actuatorfrcrange="-61 61" axis="0 1 0" limited="true" armature="0.016" />
+            <geom name="fr_calf_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501960784314 0.501960784314 1 1" density="0" mesh="fr_calf_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="fr_calf_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941176471 0.752941176471 0.752941176471 1" density="0" mesh="fr_calf_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="fr_calf_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="fr_calf_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="fr_calf_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.77" density="0" mesh="fr_calf_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="fr_calf_joint_proximal_collision" size="0.017999999999999999 0.017999999999999999" quat="0.70710678118827874 -0.70710678118481629 0 0" type="cylinder" rgba="0.35 0.65 0.9 0.25" pos="0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <geom name="fr_calf_joint_link_upper_collision" size="0.010999999999999999 0.014999999999999999 0.050216576462" pos="0.00433329668688 2.49999999999e-05 -0.0500292561044" quat="0.043187089864179608 -0.0057638009123420911 0.9990503760412216 -7.0924803573582662e-13" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <geom name="fr_calf_joint_link_lower_collision" size="0.0094999999999999998 0.014999999999999999 0.039168929640150001" pos="0.0120465647895 6.94999999997e-05 -0.13908133197" quat="0.043187089864179608 -0.0057638009123420911 0.9990503760412216 -7.0924803573582662e-13" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <body name="fr_foot_link" pos="0.0173331867475 9.99999999995e-05 -0.200117024418" quat="1 0 0 0">
+              <inertial mass="0.0611" pos="-0.0267283122653 0.000832250286883 -0.00741095046825" fullinertia="1.49402858853e-05 1.619393804e-05 1.43037454603e-05 -4.30896558466e-07 -4.27227762908e-07 -6.39938181442e-07" />
+              <geom name="fr_foot_link_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.792156862745 0.819607843137 0.933333333333 1" density="0" mesh="fr_foot_link_color_00" pos="0 0 0" quat="1 0 0 0" />
+              <geom name="fr_foot_link_main_contact" size="0.0195" pos="-0.0232466845314 2.77555756156e-17 -0.0144242060298" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+              <geom name="fr_foot_link_front_contact" size="0.0195" pos="-0.0337671773651 2.77555756156e-17 -0.00558018168924" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+              <geom name="fr_foot_link_rear_clearance" size="0.01425" pos="-0.0150988505211 0 0.00224158714763" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="rl_hip_joint" pos="-0.165 0.053 -5.75858805085e-14" quat="1 0 0 0">
+        <inertial mass="0.5946" pos="-0.0548142007942 -0.0061624548035 2.6129539858e-11" fullinertia="0.000388046027106 0.000461794808348 0.000489164304753 -8.39394069653e-06 -2.57807103951e-13 4.3565429919e-13" />
+        <joint name="rl_hip_joint" range="-0.7 0.7" actuatorfrcrange="-19.94 19.94" axis="1 0 0" limited="true" armature="0.0015" />
+        <geom name="rl_hip_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.905882352941 1 0.972549019608 1" density="0" mesh="rl_hip_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="rl_hip_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="rl_hip_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="rl_hip_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.96" density="0" mesh="rl_hip_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="rl_hip_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776470588235 0.780392156863 0.96862745098 1" density="0" mesh="rl_hip_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="rl_hip_joint_motor_collision" size="0.038249999999999999 0.0315" pos="-0.0597 -0.0109 -4.82159645543e-14" quat="0.70710678118474324 -0.70710678118835191 -1.020560098146278e-15 7.8504622933341361e-17" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+        <body name="rl_thigh_joint" pos="-0.0597 0.0175 -7.22200077519e-14" quat="1 0 0 0">
+          <inertial mass="1.09034469134" pos="-0.00429165042961 0.0725858427381 0.0254854676743" fullinertia="0.00449502753663 0.0038803972616 0.00168710343895 0.0001570032166 0.000662459554847 -0.000829742700691" />
+          <joint name="rl_thigh_joint" range="-3.35 0.35" actuatorfrcrange="-19.94 19.94" axis="0 1 0" limited="true" armature="0.0015" />
+          <geom name="rl_thigh_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501960784314 0.501960784314 1 1" density="0" mesh="rl_thigh_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rl_thigh_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941176471 0.752941176471 0.752941176471 1" density="0" mesh="rl_thigh_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rl_thigh_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="rl_thigh_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rl_thigh_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776470588235 0.780392156863 0.96862745098 1" density="0" mesh="rl_thigh_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rl_thigh_joint_visual_04" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.96" density="0" mesh="rl_thigh_joint_color_04" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rl_thigh_joint_visual_05" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.77" density="0" mesh="rl_thigh_joint_color_05" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rl_thigh_joint_visual_06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.341176470588 0.360784313725 1 1" density="0" mesh="rl_thigh_joint_color_06" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rl_thigh_joint_motor_collision" size="0.038249999999999999 0.036249999999999998" pos="3.16413562018e-15 0.0513499999996 6.48184868364e-13" quat="0.70710678118827874 -0.70710678118481629 4.7102773760506611e-16 -1.1532653396265429e-27" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="rl_thigh_joint_link_upper_collision" size="0.02 0.017500000000000002 0.052210175253500003" pos="-0.0171484298618 0.0891799999996 0.0490910516626" quat="0.98495134900954573 -0.045503617811199631 -0.16673410224176816 9.9694558164387104e-15" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="rl_thigh_joint_link_lower_collision" size="0.014999999999999999 0.017500000000000002 0.048194007926299999" pos="-0.050126179596 0.0981799999996 0.143496920243" quat="0.98495134900954573 -0.045503617811199631 -0.16673410224176816 9.9694558164387104e-15" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="rl_thigh_joint_distal_collision" size="0.017500000000000002 0.017500000000000002" pos="-0.0659554994684 0.1025 0.188811737162" quat="0.70710678118827874 -0.70710678118481629 0 0" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <body name="rl_calf_joint" pos="-0.0659554994684 0.1025 0.188811737162" quat="1 0 0 0">
+            <inertial mass="0.1984" pos="0.00916743614408 -6.95639828167e-05 -0.0712436004686" fullinertia="0.000942189204847 0.000955713199686 4.08447591195e-05 -7.5025920592e-08 6.57738459657e-05 -1.37750734707e-07" />
+            <joint name="rl_calf_joint" range="0.0 2.119891171751915" actuatorfrcrange="-61 61" axis="0 1 0" limited="true" armature="0.016" />
+            <geom name="rl_calf_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.77" density="0" mesh="rl_calf_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="rl_calf_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941176471 0.752941176471 0.752941176471 1" density="0" mesh="rl_calf_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="rl_calf_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="rl_calf_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="rl_calf_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501960784314 0.501960784314 1 1" density="0" mesh="rl_calf_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="rl_calf_joint_proximal_collision" size="0.017999999999999999 0.017999999999999999" quat="0.70710678118827874 -0.70710678118481629 0 0" type="cylinder" rgba="0.35 0.65 0.9 0.25" pos="0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <geom name="rl_calf_joint_link_upper_collision" size="0.010999999999999999 0.014999999999999999 0.050216576462" pos="0.00433329668688 2.50000000001e-05 -0.0500292561044" quat="0.043187089864179608 -0.0057638009123420911 0.9990503760412216 -7.0924803573582662e-13" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <geom name="rl_calf_joint_link_lower_collision" size="0.0094999999999999998 0.014999999999999999 0.039168929640150001" pos="0.0120465647895 6.95000000001e-05 -0.13908133197" quat="0.043187089864179608 -0.0057638009123420911 0.9990503760412216 -7.0924803573582662e-13" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <body name="rl_foot_link" pos="0.0173331867475 0.0001 -0.200117024418" quat="1 0 0 0">
+              <inertial mass="0.0611" pos="-0.0267283122653 -0.000832213286557 -0.00741095046825" fullinertia="1.49402896482e-05 1.619393804e-05 1.43037492231e-05 4.30868532727e-07 -4.27227762908e-07 6.39926129397e-07" />
+              <geom name="rl_foot_link_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.792156862745 0.819607843137 0.933333333333 1" density="0" mesh="rl_foot_link_color_00" pos="0 0 0" quat="1 0 0 0" />
+              <geom name="rl_foot_link_main_contact" size="0.0195" pos="-0.0232466845314 2.77555756156e-17 -0.0144242060298" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+              <geom name="rl_foot_link_front_contact" size="0.0195" pos="-0.0337671773651 2.77555756156e-17 -0.00558018168924" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+              <geom name="rl_foot_link_rear_clearance" size="0.01425" pos="-0.0150988505211 0 0.00224158714763" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="rr_hip_joint" pos="-0.165 -0.053 -5.75858805085e-14" quat="1 0 0 0">
+        <inertial mass="0.5946" pos="-0.0548142007942 0.00616245480357 -2.61543396334e-11" fullinertia="0.000388046027106 0.000461794808348 0.000489164304753 8.39394069653e-06 2.57806444186e-13 4.35654434095e-13" />
+        <joint name="rr_hip_joint" range="-0.7 0.7" actuatorfrcrange="-19.94 19.94" axis="1 0 0" limited="true" armature="0.0015" />
+        <geom name="rr_hip_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.96" density="0" mesh="rr_hip_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="rr_hip_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776470588235 0.780392156863 0.96862745098 1" density="0" mesh="rr_hip_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="rr_hip_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.905882352941 1 0.972549019608 1" density="0" mesh="rr_hip_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="rr_hip_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="rr_hip_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+        <geom name="rr_hip_joint_motor_collision" size="0.038249999999999999 0.0315" pos="-0.0597 0.0109 2.33832397889e-14" quat="0.70710678118827874 0.70710678118481629 9.4205547521013223e-16 2.3065306792530859e-27" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+        <body name="rr_thigh_joint" pos="-0.0597 -0.0175 4.73857064698e-14" quat="1 0 0 0">
+          <inertial mass="1.09034469134" pos="-0.00523621329346 -0.0725859373936 0.0251946781753" fullinertia="0.00442938510412 0.00383685360978 0.00170922055121 -0.000187286003495 0.000716425888345 0.000815313202175" />
+          <joint name="rr_thigh_joint" range="-3.35 0.35" actuatorfrcrange="-19.94 19.94" axis="0 1 0" limited="true" armature="0.0015" />
+          <geom name="rr_thigh_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.792156862745 0.819607843137 0.933333333333 1" density="0" mesh="rr_thigh_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rr_thigh_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.77" density="0" mesh="rr_thigh_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rr_thigh_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="rr_thigh_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rr_thigh_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.776470588235 0.780392156863 0.96862745098 1" density="0" mesh="rr_thigh_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rr_thigh_joint_visual_04" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.533333333333 0.0274509803922 1 1" density="0" mesh="rr_thigh_joint_color_04" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rr_thigh_joint_visual_05" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501960784314 0.501960784314 1 1" density="0" mesh="rr_thigh_joint_color_05" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rr_thigh_joint_visual_06" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.96" density="0" mesh="rr_thigh_joint_color_06" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rr_thigh_joint_visual_07" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941176471 0.752941176471 0.752941176471 1" density="0" mesh="rr_thigh_joint_color_07" pos="0 0 0" quat="1 0 0 0" />
+          <geom name="rr_thigh_joint_motor_collision" size="0.038249999999999999 0.036249999999999998" pos="6.42180753019e-13 -0.0513500000004 -3.66245592187e-13" quat="0.70710678118827874 0.70710678118481629 4.7102773760506611e-16 1.1532653396265429e-27" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="rr_thigh_joint_link_upper_collision" size="0.02 0.017500000000000002 0.052210175253500003" pos="-0.0171484298611 -0.0891800000004 0.0490910516616" quat="0.98495134900954795 0.045503617811150386 -0.16673410224176813 -1.8304802118507268e-14" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="rr_thigh_joint_link_lower_collision" size="0.014999999999999999 0.017500000000000002 0.048194007926299999" pos="-0.0501261795953 -0.0981800000004 0.143496920242" quat="0.98495134900954795 0.045503617811150386 -0.16673410224176813 -1.8304802118507268e-14" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <geom name="rr_thigh_joint_distal_collision" size="0.017500000000000002 0.017500000000000002" pos="-0.0659554994677 -0.1025 0.188811737161" quat="0.70710678118827874 -0.70710678118481629 0 0" type="cylinder" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+          <body name="rr_calf_joint" pos="-0.0659554994677 -0.1025 0.188811737161" quat="1 0 0 0">
+            <inertial mass="0.1984" pos="0.00916743614408 4.16405148916e-05 -0.0712436004686" fullinertia="0.000942189820922 0.000955713199686 4.08453751942e-05 1.90006658998e-08 6.57738459657e-05 5.20814083562e-07" />
+            <joint name="rr_calf_joint" range="0.0 2.119891171751915" actuatorfrcrange="-61 61" axis="0 1 0" limited="true" armature="0.016" />
+            <geom name="rr_calf_joint_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.501960784314 0.501960784314 1 1" density="0" mesh="rr_calf_joint_color_00" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="rr_calf_joint_visual_01" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.752941176471 0.752941176471 0.752941176471 1" density="0" mesh="rr_calf_joint_color_01" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="rr_calf_joint_visual_02" type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="rr_calf_joint_color_02" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="rr_calf_joint_visual_03" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.705882352941 0.623529411765 1 0.77" density="0" mesh="rr_calf_joint_color_03" pos="0 0 0" quat="1 0 0 0" />
+            <geom name="rr_calf_joint_proximal_collision" size="0.017999999999999999 0.017999999999999999" quat="0.70710678118827874 -0.70710678118481629 0 0" type="cylinder" rgba="0.35 0.65 0.9 0.25" pos="0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <geom name="rr_calf_joint_link_upper_collision" size="0.010999999999999999 0.014999999999999999 0.050216576462" pos="0.00433329668688 2.5e-05 -0.0500292561044" quat="0.043187089864179608 -0.0057638009123420911 0.9990503760412216 -7.0924803573582662e-13" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <geom name="rr_calf_joint_link_lower_collision" size="0.0094999999999999998 0.014999999999999999 0.039168929640200002" pos="0.0120465647895 6.95e-05 -0.13908133197" quat="0.043187089864179608 -0.0057638009123420911 0.9990503760412216 -7.0924803573582662e-13" type="box" rgba="0.35 0.65 0.9 0.25" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            <body name="rr_foot_link" pos="0.0173331867475 0.0001 -0.200117024418" quat="1 0 0 0">
+              <inertial mass="0.0611" pos="-0.0267283122653 0.000832250286883 -0.00741095046825" fullinertia="1.49402858853e-05 1.619393804e-05 1.43037454603e-05 -4.30896558466e-07 -4.27227762908e-07 -6.39938181442e-07" />
+              <geom name="rr_foot_link_visual_00" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.792156862745 0.819607843137 0.933333333333 1" density="0" mesh="rr_foot_link_color_00" pos="0 0 0" quat="1 0 0 0" />
+              <geom name="rr_foot_link_main_contact" size="0.0195" pos="-0.0232466845314 0 -0.0144242060298" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+              <geom name="rr_foot_link_front_contact" size="0.0195" pos="-0.0337671773651 0 -0.00558018168924" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+              <geom name="rr_foot_link_rear_clearance" size="0.01425" pos="-0.0150988505211 0 0.00224158714763" rgba="0.35 0.65 0.9 0.25" quat="1 0 0 0" group="4" contype="2" conaffinity="1" density="0" friction="0.8 0.005 0.0001" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="mid360_head_struct" pos="0 0 0" quat="1 0 0 0">
+        <inertial pos="0.208085 -0.000034 0.087006" mass="0.153" fullinertia="0.00017906049 0.00018027072 0.00018820683 -7.191e-08 -1.765161e-05 4.131e-08" />
+        <geom name="mid360_head_struct_visual" type="mesh" mesh="mid360_head_struct" pos="0 0 0" contype="0" conaffinity="0" group="1" rgba="0.25 0.27 0.30 1" density="0" />
+        <geom name="mid360_head_struct_collision" pos="0 0 0" group="4" contype="2" conaffinity="1" density="0" rgba="0.35 0.65 0.9 0.25" friction="0.8 0.005 0.0001" type="mesh" mesh="mid360_head_struct" />
+      </body>
+      <body name="lidar_link" pos="0.2072457269 0 0.09034308233" quat="1 0 0 0">
+        <inertial pos="0.00511357357666664 2.01766666666667e-06 -0.000876331013000012" mass="0.27" fullinertia="0.000128187824576332 0.000135958901553509 0.000132492508595053 7.89544309766067e-09 3.96310807914679e-06 -5.25672466499203e-09" />
+        <geom name="mid360_sensor_visual" type="mesh" mesh="mid360_sensor" pos="0 0 0" contype="0" conaffinity="0" group="1" rgba="0.73 0.76 0.79 1" density="0" />
+        <geom name="mid360_sensor_collision" pos="0.01 0 0" group="4" contype="2" conaffinity="1" density="0" rgba="0.35 0.65 0.9 0.25" friction="0.8 0.005 0.0001" type="sphere" size="0.05600410372" />
+        <site name="mid360" pos="0 0 0" size="0.008" group="5" />
+      </body>
+      <site name="imu" pos="0 0 0" size="0.005" group="5" />
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="fl_hip_joint_motor" joint="fl_hip_joint" gear="1" ctrllimited="true" ctrlrange="-19.940000000000001 19.940000000000001" />
+    <motor name="fl_thigh_joint_motor" joint="fl_thigh_joint" gear="1" ctrllimited="true" ctrlrange="-19.940000000000001 19.940000000000001" />
+    <motor name="fl_calf_joint_motor" joint="fl_calf_joint" gear="1" ctrllimited="true" ctrlrange="-61 61" />
+    <motor name="fr_hip_joint_motor" joint="fr_hip_joint" gear="1" ctrllimited="true" ctrlrange="-19.940000000000001 19.940000000000001" />
+    <motor name="fr_thigh_joint_motor" joint="fr_thigh_joint" gear="1" ctrllimited="true" ctrlrange="-19.940000000000001 19.940000000000001" />
+    <motor name="fr_calf_joint_motor" joint="fr_calf_joint" gear="1" ctrllimited="true" ctrlrange="-61 61" />
+    <motor name="rl_hip_joint_motor" joint="rl_hip_joint" gear="1" ctrllimited="true" ctrlrange="-19.940000000000001 19.940000000000001" />
+    <motor name="rl_thigh_joint_motor" joint="rl_thigh_joint" gear="1" ctrllimited="true" ctrlrange="-19.940000000000001 19.940000000000001" />
+    <motor name="rl_calf_joint_motor" joint="rl_calf_joint" gear="1" ctrllimited="true" ctrlrange="-61 61" />
+    <motor name="rr_hip_joint_motor" joint="rr_hip_joint" gear="1" ctrllimited="true" ctrlrange="-19.940000000000001 19.940000000000001" />
+    <motor name="rr_thigh_joint_motor" joint="rr_thigh_joint" gear="1" ctrllimited="true" ctrlrange="-19.940000000000001 19.940000000000001" />
+    <motor name="rr_calf_joint_motor" joint="rr_calf_joint" gear="1" ctrllimited="true" ctrlrange="-61 61" />
+  </actuator>
+  <sensor>
+    <framequat name="imu_orientation" objtype="site" objname="imu" />
+    <gyro name="imu_gyro" site="imu" />
+    <accelerometer name="imu_accelerometer" site="imu" />
+  </sensor>
+  <option timestep="0.005" integrator="implicitfast" />
+  <keyframe>
+    <key name="home" qpos="0 0 0.37 1 0 0 0 0 -2.1174471499999998 1.4566182400000001 0 -2.1174471499999998 1.4566182400000001 0 -2.1174471499999998 1.4566182400000001 0 -2.1174471499999998 1.4566182400000001" />
+  </keyframe>
+</mujoco>

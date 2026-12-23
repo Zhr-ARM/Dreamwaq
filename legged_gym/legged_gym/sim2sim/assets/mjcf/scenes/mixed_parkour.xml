@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="cdut_dog_stairs_slopes">
+  <include file="../robots/rcdog.xml" />
+  <statistic center="0 0 0.35" extent="2.5" />
+  <option timestep="0.002" gravity="0 0 -9.81" />
+  <asset>
+    <texture name="grid_tex" type="2d" builtin="checker" width="512" height="512"
+             rgb1="0.88 0.90 0.92" rgb2="0.78 0.81 0.85" />
+    <material name="grid_mat" texture="grid_tex" texrepeat="20 20" reflectance="0.1" />
+  </asset>
+  <worldbody>
+    <light pos="0 0 8" directional="true" dir="0 0 -1" />
+    <geom name="floor" type="plane" size="40 40 0.05" pos="0 0 0"
+          material="grid_mat" friction="1.0 0.05 0.05" contype="1" conaffinity="1" />
+
+    <!-- +X direction: Ascending + descending stairs (10cm step rise, 32cm tread) -->
+    <geom name="stair_up_1" type="box" pos="1.80 0 0.05" size="0.16 1.2 0.05" rgba="0.45 0.62 0.82 1" friction="1.0 0.05 0.05" />
+    <geom name="stair_up_2" type="box" pos="2.12 0 0.10" size="0.16 1.2 0.10" rgba="0.40 0.57 0.78 1" friction="1.0 0.05 0.05" />
+    <geom name="stair_up_3" type="box" pos="2.44 0 0.15" size="0.16 1.2 0.15" rgba="0.35 0.52 0.74 1" friction="1.0 0.05 0.05" />
+    <geom name="stair_up_4" type="box" pos="2.76 0 0.20" size="0.16 1.2 0.20" rgba="0.30 0.48 0.70 1" friction="1.0 0.05 0.05" />
+    <geom name="stair_top"  type="box" pos="3.52 0 0.20" size="0.60 1.2 0.20" rgba="0.28 0.45 0.66 1" friction="1.0 0.05 0.05" />
+    <geom name="stair_dn_1" type="box" pos="4.28 0 0.15" size="0.16 1.2 0.15" rgba="0.35 0.52 0.74 1" friction="1.0 0.05 0.05" />
+    <geom name="stair_dn_2" type="box" pos="4.60 0 0.10" size="0.16 1.2 0.10" rgba="0.40 0.57 0.78 1" friction="1.0 0.05 0.05" />
+    <geom name="stair_dn_3" type="box" pos="4.92 0 0.05" size="0.16 1.2 0.05" rgba="0.45 0.62 0.82 1" friction="1.0 0.05 0.05" />
+
+    <!-- +Y direction: 12 deg smooth ramp up & down -->
+    <geom name="slope_up"  type="box" pos="0 2.5 0.133" euler="0.20944 0 0"  size="1.0 1.0 0.05" rgba="0.55 0.75 0.55 1" friction="1.0 0.05 0.05" />
+    <geom name="slope_top" type="box" pos="0 4.0 0.34"                 size="1.0 0.55 0.05" rgba="0.45 0.68 0.45 1" friction="1.0 0.05 0.05" />
+    <geom name="slope_dn"  type="box" pos="0 5.5 0.133" euler="-0.20944 0 0" size="1.0 1.0 0.05" rgba="0.55 0.75 0.55 1" friction="1.0 0.05 0.05" />
+
+    <!-- -X direction: Discrete bumps / slats (5-8cm height) -->
+    <geom name="bump_1" type="box" pos="-1.5 0.0 0.025" size="0.18 1.0 0.025" rgba="0.85 0.62 0.40 1" friction="1.0 0.05 0.05" />
+    <geom name="bump_2" type="box" pos="-2.1 0.3 0.035" size="0.22 0.6 0.035" rgba="0.82 0.56 0.35 1" friction="1.0 0.05 0.05" />
+    <geom name="bump_3" type="box" pos="-2.7 -0.3 0.040" size="0.22 0.6 0.040" rgba="0.78 0.50 0.30 1" friction="1.0 0.05 0.05" />
+    <geom name="bump_4" type="box" pos="-3.4 0.0 0.030" size="0.25 1.0 0.030" rgba="0.85 0.62 0.40 1" friction="1.0 0.05 0.05" />
+  </worldbody>
+</mujoco>

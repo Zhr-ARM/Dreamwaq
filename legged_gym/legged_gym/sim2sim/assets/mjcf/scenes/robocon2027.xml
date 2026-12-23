@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="Robocon2027_RCDog_ODIN1">
+  <!-- 包内组合场景，机器人和地图均使用相对路径，避免依赖旧 build/install。 -->
+  <include file="../worlds/robocon2027.xml" />
+  <include file="../robots/rcdog.xml" />
+  <statistic center="0 0 0.3" extent="1.2" />
+  <visual>
+    <global azimuth="-45" elevation="-25" />
+  </visual>
+  <worldbody>
+    <camera name="arena_overview" pos="0 -18 24" xyaxes="1 0 0 0 0.8 0.6" fovy="55" />
+  </worldbody>
+</mujoco>

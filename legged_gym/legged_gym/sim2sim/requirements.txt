@@ -1,0 +1,7 @@
+# Separate CPU environment for MuJoCo, ONNX Runtime and the web viewer.
+numpy==2.2.6
+mujoco==3.17.0
+onnxruntime==1.23.2
+trimesh==5.2.2
+viser==1.1.1
+scipy>=1.15,<2
